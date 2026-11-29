@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T06:46:41Z",
- "count": 41,
+ "updated": "2026-11-29T06:47:05Z",
+ "count": 42,
  "scholarships": [
   {
    "id": "S001",
@@ -305,7 +305,7 @@
   {
    "id": "S016",
    "country": "IE",
-   "name": "Irish Research Council Postgraduate Scholarship",
+   "name": "Government of Ireland Postgraduate Scholarship (now Empower)",
    "provider": "Research Ireland",
    "level": "Postgraduate",
    "category": "Research",
@@ -313,12 +313,12 @@
    "who": "Research master's and PhD students in Ireland",
    "deadline": null,
    "opens": null,
-   "nextRound": "Autumn 2027",
+   "nextRound": "Check site",
    "abroadOK": "na",
-   "applyUrl": "https://www.researchireland.ie/",
+   "applyUrl": "https://www.researchireland.ie/funding/empower/",
    "source": "Research Ireland",
-   "sourceUrl": "https://www.researchireland.ie/",
-   "notes": "Confirm this year's call dates on the funder's site.",
+   "sourceUrl": "https://www.researchireland.ie/funding/government-ireland-postgraduate/",
+   "notes": "Research Ireland says the individual GOIPG scheme has closed and been folded into the Empower programme: funding now goes to institutions (invited call, one application per institution), not straight to students. Ask your university's research office how to get Empower-funded places. Amounts not published on the page.",
    "status": "active",
    "posted": "2026-11-16"
   },
@@ -821,6 +821,26 @@
    "notes": "La convocatoria para el curso 2027-28 cerró el 14 abr 2026. La del curso 2028-29 aún no está publicada (fechas e importes por confirmar). Comprueba en fulbright.es si aceptan títulos de universidades no españolas. Fulbright también tiene sesiones informativas.",
    "status": "active",
    "posted": "2026-11-28"
+  },
+  {
+   "id": "S042",
+   "country": "ES",
+   "name": "Becas internacionales de máster Iberdrola",
+   "provider": "Iberdrola",
+   "level": "Postgraduate",
+   "category": "Postgraduate abroad",
+   "amount": null,
+   "who": "Titulados y estudiantes de último curso en ingeniería, ADE, informática, ciberseguridad, IA, datos, matemáticas, TIC, etc.",
+   "deadline": "2026-03-29",
+   "opens": null,
+   "nextRound": "Mar 2027",
+   "abroadOK": "check",
+   "applyUrl": "https://www.iberdrola.com/trabaja-con-nosotros/estudiantes/becas-internacionales-master-iberdrola",
+   "source": "Iberdrola (sala de comunicación)",
+   "sourceUrl": "https://www.iberdrola.com/sala-comunicacion/noticias/detalle/iberdrola-lanza-17-edicion-programa-internacional-becas-master",
+   "notes": "17ª edición anunciada el 2 mar 2026, plazo hasta el 29 mar 2026. Másteres en unas 20 universidades (p. ej. Edimburgo, Strathclyde, Imperial College London, Comillas, Salamanca, UPV/EHU, UPM, UPV). Cuantía y número de becas no publicados en la nota. Después, opción a prácticas/empleo en el Grupo. Convocatoria 2027 aún no publicada.",
+   "status": "active",
+   "posted": "2026-11-29"
   }
  ]
 }
