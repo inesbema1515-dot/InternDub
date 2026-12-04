@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T06:48:25Z",
- "count": 42,
+ "updated": "2026-12-04T07:15:00Z",
+ "count": 43,
  "scholarships": [
   {
    "id": "S001",
@@ -513,12 +513,12 @@
    "who": "Titulados universitarios vinculados a Galicia",
    "deadline": null,
    "opens": null,
-   "nextRound": "Check site",
+   "nextRound": "Dic 2026",
    "abroadOK": "check",
    "applyUrl": "https://becas.fundacionbarrie.org/posgrado/",
    "source": "Fundación Barrié",
-   "sourceUrl": "https://becas.fundacionbarrie.org/posgrado/wp-content/uploads/sites/2/2025/11/BPE-2026_Bases-convocatoria.pdf",
-   "notes": null,
+   "sourceUrl": "https://www.elespanol.com/quincemil/cultura/educacion/20260213/ultimas-semanas-optar-becas-posgrado-extranjero-fundacion-barrie/1003744128475_0.html",
+   "notes": "La convocatoria 2026 abrió el 15 dic 2025 y cerró el 27 feb 2026 (hasta 10 becas de máster oficial a tiempo completo en el extranjero). La de 2027 aún no se ha publicado; se espera a mediados de diciembre de 2026. Revisa en las bases si exige vinculación con Galicia.",
    "status": "active",
    "posted": "2026-11-16"
   },
@@ -841,6 +841,26 @@
    "notes": "17ª edición anunciada el 2 mar 2026, plazo hasta el 29 mar 2026. Másteres en unas 20 universidades (p. ej. Edimburgo, Strathclyde, Imperial College London, Comillas, Salamanca, UPV/EHU, UPM, UPV). Cuantía y número de becas no publicados en la nota. Después, opción a prácticas/empleo en el Grupo. Convocatoria 2027 aún no publicada.",
    "status": "active",
    "posted": "2026-11-29"
+  },
+  {
+   "id": "S043",
+   "country": "IE",
+   "name": "Fidelity Investments Ireland Scholarship for Women in STEM (DCU)",
+   "provider": "Fidelity Investments Ireland & DCU Educational Trust",
+   "level": "Undergraduate",
+   "category": "Women in STEM",
+   "amount": null,
+   "who": "Women in 2nd or 3rd year of Computer Science, Computing for Business or Data Science / Data Science & AI at DCU",
+   "deadline": null,
+   "opens": null,
+   "nextRound": "Autumn 2027",
+   "abroadOK": "na",
+   "applyUrl": "https://dcuedtrust.ie/2026/09/30/fidelity-investments-ireland-and-dcu-launch-2026-scholarship-for-women-in-stem/",
+   "source": "DCU Educational Trust",
+   "sourceUrl": "https://dcuedtrust.ie/2026/09/30/fidelity-investments-ireland-and-dcu-launch-2026-scholarship-for-women-in-stem/",
+   "notes": "DCU students only — share with friends there. Announced 30 Sep 2026 as open; amount and deadline not published (contact edtrust@dcu.ie). Not open to Trinity students.",
+   "status": "active",
+   "posted": "2026-12-04"
   }
  ]
 }

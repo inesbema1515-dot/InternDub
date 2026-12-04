@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T06:48:25Z",
- "count": 164,
+ "updated": "2026-12-04T07:15:00Z",
+ "count": 167,
  "listings": [
   {
    "id": "L001",
@@ -1279,27 +1279,27 @@
    "applyUrl": "https://pwc.ie/internship",
    "contact": "Careers / early-careers team via the apply page",
    "pay": null,
-   "notes": "Opens 2 Dec 2026, closes 29 Jan 2027 at 2pm.",
+   "notes": "Opens 2 Dec 2026, closes 29 Jan 2027 at 2pm. Update 2 Dec 2026: individual Dublin streams now posted — Assurance, Technology Consulting, Deals, Specialised Assurance Services, Tax and Management Consulting Summer Intern 2027.",
    "status": "active"
   },
   {
    "id": "L066",
-   "title": "Summer Internship Programme 2027 – register interest",
+   "title": "Summer Internship Programme 2027 (all streams)",
    "company": "EY Ireland",
    "field": "Consulting & Audit",
    "type": "Summer",
    "area": "Dublin City",
    "duration": "Summer 2027",
    "eligibility": "unknown",
-   "deadline": null,
+   "deadline": "2027-01-27",
    "opens": null,
    "posted": "2026-11-01",
    "source": "gradireland",
-   "sourceUrl": "https://gradireland.com/internships",
+   "sourceUrl": "https://www.iagora.com/work/en/internships-dublin",
    "applyUrl": "https://www.ey.com/en_ie/careers",
    "contact": "Careers / early-careers team via the apply page",
    "pay": null,
-   "notes": "Listed as 'opening soon' — register interest.",
+   "notes": "Applications now open (posted 2–4 Dec 2026) and close 27 Jan 2027. Streams include Assurance, Tax, Strategy & Transactions, Business Consulting, Technology Consulting, Risk Consulting, Technology Risk, People Consulting, Climate Change & Sustainability (CCaSS), AI & Data and Law. Fully paid; all disciplines, on track for a 2:1. Only ONE application per candidate across the whole EY summer programme. Offices also in Cork, Galway, Limerick and Waterford.",
    "status": "active"
   },
   {
@@ -3039,7 +3039,7 @@
    "applyUrl": "https://lifeattiktok.com/",
    "contact": "Careers / early-careers team via the apply page",
    "pay": null,
-   "notes": "Three language-specific versions of the AI Reinforcement Training intern role (see L072), opened 25 Nov 2026. Fluency in the named language required.",
+   "notes": "Three language-specific versions of the AI Reinforcement Training intern role (see L072), opened 25 Nov 2026. Fluency in the named language required. A Finnish-speaking version of this role was also posted on 25 Nov 2026.",
    "status": "active"
   },
   {
@@ -3281,6 +3281,66 @@
    "sourceUrl": "https://www.tourismireland.com/careers/global-internship-programme1",
    "applyUrl": "https://www.tourismireland.com/careers/global-internship-programme1",
    "notes": "Final-year students or graduates within the last 12 months. Placements in Dublin, Coleraine, London, New York/San Francisco, Toronto, Copenhagen, Amsterdam, Frankfurt, Paris, Milan. Closes 5pm 8 Jan 2027; interviews Jan–Feb."
+  },
+  {
+   "id": "L166",
+   "posted": "2026-12-04",
+   "status": "active",
+   "opens": null,
+   "contact": "Careers / early-careers team via the apply page",
+   "title": "Law Summer Internship Programme 2027",
+   "company": "EY Ireland (EY Law)",
+   "field": "Legal",
+   "type": "Summer",
+   "area": "Dublin (Wilton Park)",
+   "duration": "Summer 2027 (length not stated)",
+   "eligibility": "unknown",
+   "deadline": "2027-01-27",
+   "source": "iAgora Dublin",
+   "sourceUrl": "https://www.iagora.com/work/en/offer/internship-ireland-legal/6646185",
+   "applyUrl": "https://ey.com/en_ie/careers/what-you-can-do-here/student-programmes/programmes/undergraduate-programmes2/summer-internship-programmes/law-internship-programme",
+   "pay": "Paid (competitive salary; amount not stated)",
+   "notes": "Posted 2 Dec 2026; closes 27 Jan 2027. All disciplines and backgrounds, on track for a 2:1. Choose a sector preference (All Industry or Global Financial Services). Strong performers may get a graduate conversion interview. One application only across EY's summer programme."
+  },
+  {
+   "id": "L167",
+   "posted": "2026-12-04",
+   "status": "active",
+   "opens": null,
+   "contact": "Careers / early-careers team via the apply page",
+   "title": "AI & Data Summer Internship Programme 2027",
+   "company": "EY Ireland",
+   "field": "Data & AI",
+   "type": "Summer",
+   "area": "Dublin (also Cork, Galway, Limerick, Waterford)",
+   "duration": "Summer 2027 (length not stated)",
+   "eligibility": "unknown",
+   "deadline": "2027-01-27",
+   "source": "iAgora Dublin",
+   "sourceUrl": "https://www.iagora.com/work/en/offer/internship-ireland-finance/6655614",
+   "applyUrl": "https://www.ey.com/en_ie/careers/what-you-can-do-here/student-programmes/programmes/undergraduate-programmes2/summer-internship-programmes",
+   "pay": "Paid (amount not stated)",
+   "notes": "Posted 4 Dec 2026; closes 27 Jan 2027. All disciplines, on track for a 2:1. One application only across EY's summer programme (see also the general EY listing)."
+  },
+  {
+   "id": "L168",
+   "posted": "2026-12-04",
+   "status": "active",
+   "opens": null,
+   "contact": "Careers / early-careers team via the apply page",
+   "title": "Procurement Specialist Intern, Early Career – 2027",
+   "company": "Amazon",
+   "field": "Business & Ops",
+   "type": "Off-cycle",
+   "area": "Dublin",
+   "duration": "6 months, full-time",
+   "eligibility": "penfinal",
+   "deadline": null,
+   "source": "iAgora Dublin / The Inroad",
+   "sourceUrl": "https://www.iagora.com/work/en/offer/internship-ireland-logistics/6645991",
+   "applyUrl": "https://www.amazon.jobs/en/search?base_query=Procurement+Specialist+Intern&loc_query=Dublin",
+   "pay": null,
+   "notes": "Posted 1–2 Dec 2026, Amazon Global Procurement Operations team. Penultimate or final-year students in business, procurement, logistics, supply chain, accounting or similar. C1 English; CV in English. Start date and deadline not listed."
   }
  ]
 }
