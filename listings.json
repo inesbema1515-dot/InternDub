@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T07:15:00Z",
- "count": 167,
+ "updated": "2026-12-05T07:00:00Z",
+ "count": 171,
  "listings": [
   {
    "id": "L001",
@@ -1219,7 +1219,7 @@
    "applyUrl": "https://gradireland.com/organisations/kpmg",
    "contact": "Careers / early-careers team via the apply page",
    "pay": null,
-   "notes": "",
+   "notes": "Re-posted as open on 4 Dec 2026 (The Inroad); closing date not listed.",
    "status": "active"
   },
   {
@@ -1239,7 +1239,7 @@
    "applyUrl": "https://gradireland.com/organisations/kpmg",
    "contact": "Careers / early-careers team via the apply page",
    "pay": null,
-   "notes": null,
+   "notes": "Re-posted as open on 4 Dec 2026 (The Inroad); closing date not listed.",
    "status": "active"
   },
   {
@@ -1259,7 +1259,7 @@
    "applyUrl": "https://gradireland.com/organisations/kpmg",
    "contact": "Careers / early-careers team via the apply page",
    "pay": null,
-   "notes": null,
+   "notes": "Re-posted as open on 4 Dec 2026 (The Inroad); closing date not listed.",
    "status": "active"
   },
   {
@@ -1670,16 +1670,16 @@
    "type": "Placement",
    "area": "Dublin",
    "duration": "Placement",
-   "eligibility": "unknown",
+   "eligibility": "min2",
    "deadline": null,
    "opens": null,
    "posted": "2026-11-04",
    "source": "The Inroad",
-   "sourceUrl": "https://www.the-inroad.com/summer-internships/ireland",
+   "sourceUrl": "https://www.iagora.com/work/en/offer/internship-ireland-marketing/6653749",
    "applyUrl": "https://careers.kenvue.com/",
    "contact": "Careers / early-careers team via the apply page",
    "pay": null,
-   "notes": null,
+   "notes": "Re-posted 3 Dec 2026 as 'Commercial Marketing Trainee' (Dublin, hybrid, 2+ office days a week). Requires 2 completed years of degree study with at least a 2:2 in first year; business degrees preferred. Video interviews, then an assessment centre on 27 Jan 2027. Deadline not stated.",
    "status": "active"
   },
   {
@@ -3341,6 +3341,86 @@
    "applyUrl": "https://www.amazon.jobs/en/search?base_query=Procurement+Specialist+Intern&loc_query=Dublin",
    "pay": null,
    "notes": "Posted 1–2 Dec 2026, Amazon Global Procurement Operations team. Penultimate or final-year students in business, procurement, logistics, supply chain, accounting or similar. C1 English; CV in English. Start date and deadline not listed."
+  },
+  {
+   "id": "L169",
+   "title": "Summer Internship Programme 2027 (all streams)",
+   "company": "Deloitte Ireland",
+   "field": "Consulting & Audit",
+   "type": "Summer",
+   "area": "Dublin + regional offices",
+   "duration": "9 weeks (June–August) · fully paid",
+   "eligibility": "unknown",
+   "deadline": null,
+   "opens": null,
+   "posted": "2026-12-05",
+   "source": "The Inroad / Deloitte Ireland",
+   "sourceUrl": "https://www.deloitte.com/ie/en/careers/explore-your-fit/early-careers/summer-intern-programme.html",
+   "applyUrl": "https://deloitteie.wd3.myworkdayjobs.com/en-US/Early_Careers",
+   "contact": "Careers / early-careers team via the apply page",
+   "pay": null,
+   "notes": "Deloitte says applications for 2027 are open (individual Dublin postings went up 3 Dec 2026: Advisory – Forensic Technology, Tax & Legal, Tax & Legal – Reward & Development (Gi3), Enabling Areas). Streams: Audit & Assurance; Tax & Legal; Technology & Transformation; Strategy, Risk & Transactions Advisory. Open to undergraduates (year not specified); apply to one stream only. Offices: Dublin, Cork, Limerick, Galway, Belfast. Closing date not published.",
+   "status": "active"
+  },
+  {
+   "id": "L170",
+   "title": "KPMG Law Summer Internship 2027",
+   "company": "KPMG",
+   "field": "Legal",
+   "type": "Summer",
+   "area": "Dublin City",
+   "duration": "Summer 2027",
+   "eligibility": "unknown",
+   "deadline": null,
+   "opens": null,
+   "posted": "2026-12-05",
+   "source": "The Inroad",
+   "sourceUrl": "https://www.the-inroad.com/summer-internships/ireland",
+   "applyUrl": "https://kpmgireland.avature.net/careers",
+   "contact": "Careers / early-careers team via the apply page",
+   "pay": null,
+   "notes": "Posted 4 Dec 2026 alongside KPMG's other 2027 summer internships. KPMG Law covers corporate law, M&A, financial services regulation, employment and data privacy. Duration, eligibility and closing date not listed.",
+   "status": "active"
+  },
+  {
+   "id": "L171",
+   "title": "ECS Intern",
+   "company": "Euronext",
+   "field": "Legal",
+   "type": "Off-cycle",
+   "area": "Dublin",
+   "duration": "Not stated",
+   "eligibility": "unknown",
+   "deadline": null,
+   "opens": null,
+   "posted": "2026-12-05",
+   "source": "iAgora Dublin",
+   "sourceUrl": "https://www.iagora.com/work/en/offer/internship-ireland-legal/6641787",
+   "applyUrl": "https://www.euronext.com/en/about/careers",
+   "contact": "Careers / early-careers team via the apply page",
+   "pay": null,
+   "notes": "Euronext Dublin internship listed under Legal on iAgora (English). Duration, start date, eligibility and deadline not stated.",
+   "status": "active"
+  },
+  {
+   "id": "L172",
+   "title": "Investor Relations Intern (12 months)",
+   "company": "Citco",
+   "field": "Finance",
+   "type": "Placement",
+   "area": "Dublin",
+   "duration": "12 months, June 2027 – June 2028",
+   "eligibility": "unknown",
+   "deadline": null,
+   "opens": null,
+   "posted": "2026-12-05",
+   "source": "eFinancialCareers / OffCycle",
+   "sourceUrl": "https://www.efinancialcareers.ie/jobs-Ireland-Dublin-Investor_Relations_Intern.id25048444",
+   "applyUrl": "https://www.efinancialcareers.ie/jobs-Ireland-Dublin-Investor_Relations_Intern.id25048444",
+   "contact": "Careers / early-careers team via the apply page",
+   "pay": "Competitive (no figure given)",
+   "notes": "Posted 4–5 Dec 2026. For students on a business or finance-related degree who can do a 12-month placement as part of their course. Deadline not stated.",
+   "status": "active"
   }
  ]
 }

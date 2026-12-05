@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T07:15:00Z",
- "count": 43,
+ "updated": "2026-12-05T07:00:00Z",
+ "count": 44,
  "scholarships": [
   {
    "id": "S001",
@@ -318,7 +318,7 @@
    "applyUrl": "https://www.researchireland.ie/funding/empower/",
    "source": "Research Ireland",
    "sourceUrl": "https://www.researchireland.ie/funding/government-ireland-postgraduate/",
-   "notes": "Research Ireland says the individual GOIPG scheme has closed and been folded into the Empower programme: funding now goes to institutions (invited call, one application per institution), not straight to students. Ask your university's research office how to get Empower-funded places. Amounts not published on the page.",
+   "notes": "Research Ireland says the individual GOIPG scheme has closed and been folded into the Empower programme: funding now goes to institutions (invited call, one application per institution), not straight to students. Ask your university's research office how to get Empower-funded places. Amounts not published on the page. Update Dec 2026: universities are now running their own Empower-funded rounds, e.g. University of Galway's 2027 PhD scholarships (S044, deadline 5 Feb 2027).",
    "status": "active",
    "posted": "2026-11-16"
   },
@@ -518,7 +518,7 @@
    "applyUrl": "https://becas.fundacionbarrie.org/posgrado/",
    "source": "Fundación Barrié",
    "sourceUrl": "https://www.elespanol.com/quincemil/cultura/educacion/20260213/ultimas-semanas-optar-becas-posgrado-extranjero-fundacion-barrie/1003744128475_0.html",
-   "notes": "La convocatoria 2026 abrió el 15 dic 2025 y cerró el 27 feb 2026 (hasta 10 becas de máster oficial a tiempo completo en el extranjero). La de 2027 aún no se ha publicado; se espera a mediados de diciembre de 2026. Revisa en las bases si exige vinculación con Galicia.",
+   "notes": "La convocatoria 2026 abrió el 15 dic 2025 y cerró el 27 feb 2026 (hasta 10 becas de máster oficial a tiempo completo en el extranjero). La de 2027 aún no se ha publicado; se espera a mediados de diciembre de 2026. Revisa en las bases si exige vinculación con Galicia. Comprobado 5 dic 2026: la web aún no muestra la convocatoria 2027 (solo formulario para recibir aviso).",
    "status": "active",
    "posted": "2026-11-16"
   },
@@ -861,6 +861,26 @@
    "notes": "DCU students only — share with friends there. Announced 30 Sep 2026 as open; amount and deadline not published (contact edtrust@dcu.ie). Not open to Trinity students.",
    "status": "active",
    "posted": "2026-12-04"
+  },
+  {
+   "id": "S044",
+   "country": "IE",
+   "name": "University of Galway Government of Ireland Scholarships (PhD) 2027",
+   "provider": "University of Galway / Research Ireland (Empower)",
+   "level": "Postgraduate",
+   "category": "Research",
+   "amount": "Fees + stipend + direct research costs for up to 4 years (figures not published on the announcement)",
+   "who": "Outstanding PhD candidates in any discipline at the University of Galway",
+   "deadline": "2027-02-05",
+   "opens": null,
+   "nextRound": "Dec 2027",
+   "abroadOK": "na",
+   "applyUrl": "https://www.universityofgalway.ie/galwayphd/",
+   "source": "University of Galway news",
+   "sourceUrl": "https://www.universityofgalway.ie/about-us/news-and-events/news-archive/2026/december/university-of-galway-government-of-ireland-scholarships-phd-programme-for-2027-is-launched-1.html",
+   "notes": "Launched 2 Dec 2026; funded through Research Ireland's Empower programme and includes the Hardiman PhD Scholarships. Applications are submitted by the primary supervisor through the university's research system by 17:00 on 5 Feb 2027, so contact a prospective supervisor early.",
+   "status": "active",
+   "posted": "2026-12-05"
   }
  ]
 }
