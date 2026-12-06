@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:00:00Z",
+ "updated": "2026-12-06T06:49:23Z",
  "count": 171,
  "listings": [
   {
@@ -219,8 +219,8 @@
    "applyUrl": "https://careers.jpmorgan.com/ie/en/students/programs",
    "contact": "Careers / early-careers team via the apply page",
    "pay": null,
-   "notes": null,
-   "status": "active"
+   "notes": " Applications closed 1 Dec 2026 (marked closed on The Inroad Ireland tracker).",
+   "status": "removed"
   },
   {
    "id": "L012",
@@ -339,8 +339,8 @@
    "applyUrl": "https://www.arista.com/en/careers",
    "contact": "Careers / early-careers team via the apply page",
    "pay": null,
-   "notes": null,
-   "status": "active"
+   "notes": " Applications closed 5 Dec 2026 (marked closed on The Inroad Ireland tracker).",
+   "status": "removed"
   },
   {
    "id": "L018",
@@ -2371,7 +2371,7 @@
    "posted": "2026-11-21",
    "contact": "Careers / early-careers team via the apply page",
    "pay": null,
-   "status": "active",
+   "status": "removed",
    "title": "Software Development Internship",
    "company": "F5",
    "field": "Software",
@@ -2380,7 +2380,7 @@
    "source": "The Inroad",
    "sourceUrl": "https://www.the-inroad.com/opportunities?q=F5%20Networks&country=IE",
    "applyUrl": "https://www.f5.com/company/careers/early-careers/emea",
-   "notes": "Listed on The Inroad on 19 Nov 2026 as Dublin. Duration, eligibility and deadline not found – check F5's EMEA early-careers page."
+   "notes": "Listed on The Inroad on 19 Nov 2026 as Dublin. Duration, eligibility and deadline not found – check F5's EMEA early-careers page. Applications closed 1 Dec 2026 (marked closed on The Inroad Ireland tracker)."
   },
   {
    "id": "L121",

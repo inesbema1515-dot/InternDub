@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T07:00:00Z",
- "count": 33,
+ "updated": "2026-12-06T06:49:23Z",
+ "count": 34,
  "hackathons": [
   {
    "id": "H001",
@@ -798,6 +798,32 @@
    "notes": "17:30–19:00. A 90-minute hackathon-style teacher workshop, not a coding event. Price not listed; Eventbrite says sales end soon.",
    "status": "active",
    "posted": "2026-11-29"
+  },
+  {
+   "id": "H034",
+   "name": "SETU Hackathon for the Sustainable Development Goals (SDGs)",
+   "organiser": "South East Technological University (SETU)",
+   "start": null,
+   "end": null,
+   "expected": "Feb 2027",
+   "city": "Online",
+   "venue": "Online (Showcase Final held separately)",
+   "format": "Online",
+   "audience": "Full-time or part-time undergraduate and postgraduate students in any discipline at UCC, MTU, TCD, DCU, SETU or DkIT (2026 edition); teams of up to 5, no business background needed",
+   "tags": [
+    "Sustainability",
+    "SDGs",
+    "Students",
+    "Ideas / pitching"
+   ],
+   "prize": "2026 Showcase Final: €5,000 overall winners, €4,000 most creative solution, €3,000 best pitch",
+   "regDeadline": null,
+   "url": "https://www.setu.ie/events/setu-hackathon-for-sustainable-development-goals-sdgs",
+   "source": "SETU events page",
+   "sourceUrl": "https://www.setu.ie/events/setu-hackathon-for-sustainable-development-goals-sdgs",
+   "notes": "The 2026 edition ran online on Thu 12 Feb 2026 (14:00–17:00), with the overall winner going on to a Showcase Final on 20 Feb 2026. Trinity students were eligible. The 2027 date hasn't been announced; expected around February based on the last edition.",
+   "status": "active",
+   "posted": "2026-12-06"
   }
  ]
 }
