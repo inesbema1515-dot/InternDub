@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:49:07Z",
+ "updated": "2026-12-09T06:49:58Z",
  "count": 34,
  "hackathons": [
   {
@@ -22,7 +22,7 @@
    "url": "https://www.eventbrite.ie/e/ey-student-pitch-perfect-innovate-build-pitch-tickets-2004316611941",
    "source": "Hackathon Hub",
    "sourceUrl": "https://hackathonhub.eu/hackathons/dublin",
-   "notes": "Student innovation and pitching challenge, today from 9:30am. Register on Eventbrite.",
+   "notes": "Student innovation and pitching challenge; took place on 19 Nov 2026 from 9:30am (registration was via Eventbrite).",
    "status": "active",
    "posted": "2026-11-16"
   },
@@ -581,9 +581,9 @@
    "id": "H025",
    "name": "Pressure Cooker – Dublin Startup Hackathon",
    "organiser": "Baseline + Give(a)Go (Dublin AI Week)",
-   "start": "2026-10-02",
-   "end": "2026-10-08",
-   "expected": null,
+   "start": null,
+   "end": null,
+   "expected": "Oct 2027",
    "city": "Dublin",
    "venue": "Baseline, Dublin",
    "format": "In-person",
@@ -597,7 +597,7 @@
    "url": "https://www.dublinaiweek.com/hackathon",
    "source": "CreateWith",
    "sourceUrl": "https://www.createwith.com/event/dublin-pressure-cooker-dublin-startup-hackathon-oct-2026",
-   "notes": "Week-long build-and-sell hackathon for brand-new companies during Dublin AI Week. Likely to return with Dublin AI Week in Oct 2027.",
+   "notes": "Week-long build-and-sell hackathon for brand-new companies during Dublin AI Week; the 2026 edition ran 2–8 Oct 2026 at Baseline. The 2027 date hasn't been announced; expected with Dublin AI Week in Oct 2027.",
    "status": "active",
    "posted": "2026-11-18"
   },

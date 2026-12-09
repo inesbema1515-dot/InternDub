@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T06:49:07Z",
- "count": 44,
+ "updated": "2026-12-09T06:49:58Z",
+ "count": 45,
  "scholarships": [
   {
    "id": "S001",
@@ -881,6 +881,26 @@
    "notes": "Launched 2 Dec 2026; funded through Research Ireland's Empower programme and includes the Hardiman PhD Scholarships. Applications are submitted by the primary supervisor through the university's research system by 17:00 on 5 Feb 2027, so contact a prospective supervisor early. Scholarships start 1 Sep 2027 (full-time, 4 years).",
    "status": "active",
    "posted": "2026-12-05"
+  },
+  {
+   "id": "S045",
+   "country": "IE",
+   "name": "gradireland Undergraduate of the Year Awards 2027",
+   "provider": "gradireland (with sponsoring graduate employers)",
+   "level": "Undergraduate",
+   "category": "Work experience",
+   "amount": "No cash amount published; partner-dependent prizes that may include paid internships, graduate programmes and one-to-one mentoring",
+   "who": "Ireland's most talented undergraduates; several award categories, each sponsored by a graduate employer (you may enter only one)",
+   "deadline": "2027-01-25",
+   "opens": null,
+   "nextRound": "Dec 2027",
+   "abroadOK": "na",
+   "applyUrl": "https://www.undergraduateoftheyear.ie/",
+   "source": "Trinity Careers news",
+   "sourceUrl": "https://www.tcd.ie/careers/news/recent-news/news-article-ugoty-2027-applications/",
+   "notes": "Applications open (Trinity Careers news, 7 Dec 2026); close 25 Jan 2027 at noon. About two hours to apply (personal details, up to three SHL online tests, up to three partner questions; can save and resume). Shortlisted candidates do an interview and assessment centre; top ten per category go to the ceremony on 7 Apr 2027. Detailed year-of-study eligibility not stated on the Trinity page; check the award site.",
+   "status": "active",
+   "posted": "2026-12-09"
   }
  ]
 }
