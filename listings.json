@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T06:48:05Z",
- "count": 183,
+ "updated": "2026-12-11T06:46:44Z",
+ "count": 185,
  "listings": [
   {
    "id": "L001",
@@ -3024,7 +3024,7 @@
   },
   {
    "id": "L153",
-   "title": "AI Reinforcement Training Project Intern – Dutch / Mandarin / Finnish speaking",
+   "title": "AI Reinforcement Training Project Intern – Dutch / Mandarin / Finnish / Spanish speaking",
    "company": "TikTok",
    "field": "Data & AI",
    "type": "Off-cycle",
@@ -3039,7 +3039,7 @@
    "applyUrl": "https://lifeattiktok.com/",
    "contact": "Careers / early-careers team via the apply page",
    "pay": null,
-   "notes": "Three language-specific versions of the AI Reinforcement Training intern role (see L072), opened 25 Nov 2026. Fluency in the named language required. A Finnish-speaking version of this role was also posted on 25 Nov 2026.",
+   "notes": "Language-specific versions of the AI Reinforcement Training intern role (see L072). Dutch, Mandarin and Finnish versions opened 25 Nov 2026; a Spanish-speaking version opened 10 Dec 2026 (per The Inroad). Fluency in the named language required.",
    "status": "active"
   },
   {
@@ -3660,6 +3660,46 @@
    "contact": "Careers / early-careers team via the apply page",
    "pay": null,
    "notes": "13-month placement year with regular travel to HP's Dublin office, for students currently on a bachelor's or master's programme. The listing also mentions being able to live and work in the UK, which conflicts with the Dublin location — check with HP. Pay not disclosed.",
+   "status": "active"
+  },
+  {
+   "id": "L185",
+   "title": "Infrastructure Operations Internship (9-month placement)",
+   "company": "Global Payments",
+   "field": "Software",
+   "type": "Placement",
+   "area": "Dublin",
+   "duration": "9 months",
+   "eligibility": "unknown",
+   "deadline": null,
+   "opens": null,
+   "posted": "2026-12-11",
+   "source": "eFinancialCareers (via OffCycle)",
+   "sourceUrl": "https://www.efinancialcareers.com/jobs-Ireland-Dublin-Infrastructure_Operations_Internship.id25071700",
+   "applyUrl": "https://www.efinancialcareers.com/jobs-Ireland-Dublin-Infrastructure_Operations_Internship.id25071700",
+   "contact": "Careers / early-careers team via the apply page",
+   "pay": null,
+   "notes": "IT infrastructure operations placement (job ID R0078258), posted ~10 Dec 2026. For students studying toward (or recently completed) a bachelor's, higher diploma or equivalent in a related field; must be able to work in Ireland for the full nine months. Start date and closing date not stated; pay listed only as 'competitive'.",
+   "status": "active"
+  },
+  {
+   "id": "L186",
+   "title": "Food and Beverage Intern – Conrad Dublin",
+   "company": "Hilton (Conrad Dublin)",
+   "field": "Business & Ops",
+   "type": "Ongoing",
+   "area": "Dublin City",
+   "duration": "Not stated",
+   "eligibility": "unknown",
+   "deadline": "2026-12-11",
+   "opens": null,
+   "posted": "2026-12-11",
+   "source": "OffCycle",
+   "sourceUrl": "https://offcycle.net/internships/city/dublin/",
+   "applyUrl": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/233653",
+   "contact": "Careers / early-careers team via the apply page",
+   "pay": null,
+   "notes": "Hospitality F&B internship at the Conrad Dublin hotel. OffCycle lists the closing date as 11 Dec 2026; duration, start date and pay are not stated on the posting.",
    "status": "active"
   }
  ]

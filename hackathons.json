@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T06:48:05Z",
- "count": 34,
+ "updated": "2026-12-11T06:46:44Z",
+ "count": 35,
  "hackathons": [
   {
    "id": "H001",
@@ -824,6 +824,31 @@
    "notes": "The 2026 edition ran online on Thu 12 Feb 2026 (14:00–17:00), with the overall winner going on to a Showcase Final on 20 Feb 2026. Trinity students were eligible. The 2027 date hasn't been announced; expected around February based on the last edition.",
    "status": "active",
    "posted": "2026-12-06"
+  },
+  {
+   "id": "H035",
+   "name": "UCD Smurfit Agentic AI Hackathon",
+   "organiser": "UCD Michael Smurfit Graduate Business School",
+   "start": "2027-02-01",
+   "end": "2027-03-01",
+   "expected": null,
+   "city": "Dublin",
+   "venue": "Online challenge; live final at UCD Smurfit, Blackrock campus",
+   "format": "Hybrid",
+   "audience": "UCD Smurfit students (any programme), staff and faculty",
+   "tags": [
+    "AI",
+    "agents",
+    "business"
+   ],
+   "prize": null,
+   "regDeadline": null,
+   "url": "https://ucd-hackathon.github.io/",
+   "source": "UCD Smurfit hackathon site",
+   "sourceUrl": "https://ucd-hackathon.github.io/",
+   "notes": "Inaugural edition. Registration opens 6 Jan 2027, recorded talks from late Jan, online challenge starts 1 Feb; finalists present to industry judges on Mon 1 Mar 2027 (4–6 pm). Build and submit an AI agent for a business task. Prizes not announced. Open only to the UCD Smurfit community.",
+   "status": "active",
+   "posted": "2026-12-11"
   }
  ]
 }
