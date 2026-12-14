@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T06:46:23Z",
- "count": 45,
+ "updated": "2026-12-14T06:48:46Z",
+ "count": 47,
  "scholarships": [
   {
    "id": "S001",
@@ -518,7 +518,7 @@
    "applyUrl": "https://becas.fundacionbarrie.org/posgrado/",
    "source": "Fundación Barrié",
    "sourceUrl": "https://www.elespanol.com/quincemil/cultura/educacion/20260213/ultimas-semanas-optar-becas-posgrado-extranjero-fundacion-barrie/1003744128475_0.html",
-   "notes": "La convocatoria 2026 abrió el 15 dic 2025 y cerró el 27 feb 2026 (hasta 10 becas de máster oficial a tiempo completo en el extranjero). La de 2027 aún no se ha publicado; se espera a mediados de diciembre de 2026. Revisa en las bases si exige vinculación con Galicia. Comprobado 5 dic 2026: la web aún no muestra la convocatoria 2027 (solo formulario para recibir aviso). Checked 7 Dec 2026: the foundation's site does not list a 2027 call yet (it offers email alerts for the next call). Checked 11 Dec 2026: still no 2027 call on the site.",
+   "notes": "La convocatoria 2026 abrió el 15 dic 2025 y cerró el 27 feb 2026 (hasta 10 becas de máster oficial a tiempo completo en el extranjero). La de 2027 aún no se ha publicado; se espera a mediados de diciembre de 2026. Revisa en las bases si exige vinculación con Galicia. Comprobado 5 dic 2026: la web aún no muestra la convocatoria 2027 (solo formulario para recibir aviso). Checked 7 Dec 2026: the foundation's site does not list a 2027 call yet (it offers email alerts for the next call). Checked 11 Dec 2026: still no 2027 call on the site. Checked 14 Dec 2026: still no 2027 call on the site.",
    "status": "active",
    "posted": "2026-11-16"
   },
@@ -901,6 +901,46 @@
    "notes": "Applications open (Trinity Careers news, 7 Dec 2026); close 25 Jan 2027 at noon. About two hours to apply (personal details, up to three SHL online tests, up to three partner questions; can save and resume). Shortlisted candidates do an interview and assessment centre; top ten per category go to the ceremony on 7 Apr 2027. Detailed year-of-study eligibility not stated on the Trinity page; check the award site.",
    "status": "active",
    "posted": "2026-12-09"
+  },
+  {
+   "id": "S046",
+   "country": "ES",
+   "name": "Becas ICEX de Internacionalización Empresarial (52.ª promoción)",
+   "provider": "ICEX España Exportación e Inversiones",
+   "level": "Postgraduate",
+   "category": "Work experience",
+   "amount": "Fase 0: máster en Gestión Internacional de la Empresa pagado por ICEX + 800 € de manutención (2.500 € si no estás empadronado en Madrid ≥3 años). Fases I y II: prácticas en Oficinas Económicas y Comerciales de España en el exterior y en empresas/organismos internacionales, de unos 23.900 € a 48.500 € brutos/año según la ciudad",
+   "who": "Nacionales de la UE nacidos a partir del 1 ene 1999, con título universitario que dé acceso a máster, inglés B2 como mínimo y residencia en España ≥6 meses antes de la convocatoria (hay una regla especial para estudiantes españoles que se fueron al extranjero)",
+   "deadline": "2027-03-16",
+   "opens": "2027-03-02",
+   "nextRound": "Dic 2027",
+   "abroadOK": "check",
+   "applyUrl": "https://www.icex.es/",
+   "source": "BOE",
+   "sourceUrl": "https://boe.es/boe/dias/2026/12/01/pdfs/BOE-B-2026-39779.pdf",
+   "notes": "Convocada por resolución de 26 nov 2026 (BOE 1 dic 2026, BDNS 945346). Solicitudes del 2 al 16 mar 2027 hasta las 14:00 (hora de Madrid). Hace falta tener el título, así que sirve a quien termine el grado. Si estudias fuera de España, revisa en las bases la regla de residencia para estudiantes españoles en el extranjero.",
+   "status": "active",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "S047",
+   "country": "ES",
+   "name": "Ayudas del Banco de España para estudios de posgrado en Economía y Finanzas",
+   "provider": "Banco de España",
+   "level": "Postgraduate",
+   "category": "Postgraduate abroad",
+   "amount": "Ronda 2026-27: 29.000 $ (EE. UU.), 18.500 £ (Reino Unido) o 21.500 € (España y resto de Europa) brutos/año + matrícula; renovable un segundo año; estancia de 1–2 meses en el Banco de España pagada a 1.550 €/mes",
+   "who": "Españoles con licenciatura o grado que empiezan o completan un posgrado oficial en economía o finanzas, en España o en el extranjero; pueden pedirla estudiantes de último curso que tengan el título antes del 1 de septiembre",
+   "deadline": null,
+   "opens": null,
+   "nextRound": "Ene–Feb 2027",
+   "abroadOK": "check",
+   "applyUrl": "https://www.bde.es/wbe/es/sobre-banco/trabajar-banco/becas-investigacion-ayudas-bde/",
+   "source": "Banco de España",
+   "sourceUrl": "https://www.bde.es/f/webbde/PER/convoca/ficheros/descargar/Bases26_27.pdf",
+   "notes": "Hasta 10 ayudas. La ronda 2026-27 cerró el 18 feb 2026 a las 14:00. La convocatoria 2027-28 aún no está publicada (fechas sin anunciar). Revisa en las bases si un grado de universidad extranjera cumple el requisito de titulación. Se solicita online en la sección «Convocatorias con plazo abierto».",
+   "status": "active",
+   "posted": "2026-12-14"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T06:46:23Z",
- "count": 35,
+ "updated": "2026-12-14T06:48:46Z",
+ "count": 36,
  "hackathons": [
   {
    "id": "H001",
@@ -849,6 +849,31 @@
    "notes": "Inaugural edition. Registration opens 6 Jan 2027, recorded talks from late Jan, online challenge starts 1 Feb; finalists present to industry judges on Mon 1 Mar 2027 (4–6 pm). Build and submit an AI agent for a business task. Prizes not announced. Open only to the UCD Smurfit community.",
    "status": "active",
    "posted": "2026-12-11"
+  },
+  {
+   "id": "H036",
+   "name": "NDRC Founder Weekend – Galway",
+   "organiser": "NDRC",
+   "start": "2026-11-07",
+   "end": "2026-11-08",
+   "expected": null,
+   "city": "Galway",
+   "venue": null,
+   "format": "In-person",
+   "audience": "Anyone interested in startups: come solo, without an idea, or as a team of up to four with an idea",
+   "tags": [
+    "startup",
+    "entrepreneurship",
+    "free"
+   ],
+   "prize": null,
+   "regDeadline": null,
+   "url": "https://www.ndrc.ie/founder-weekend",
+   "source": "NDRC",
+   "sourceUrl": "https://www.ndrc.ie/founder-weekend",
+   "notes": "Free weekend startup hackathon, listed under NDRC's '2026 Hackathons'. Places were limited (register interest). NDRC also runs free one-day 'Startup Sprint' events; dates aren't on its site, so email programmes@ndrc.ie.",
+   "status": "active",
+   "posted": "2026-12-14"
   }
  ]
 }

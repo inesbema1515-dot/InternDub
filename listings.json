@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T06:46:23Z",
- "count": 189,
+ "updated": "2026-12-14T06:48:46Z",
+ "count": 190,
  "listings": [
   {
    "id": "L001",
@@ -3780,6 +3780,26 @@
    "contact": "Careers / early-careers team via the apply page",
    "pay": null,
    "notes": "Listed as opening 11 Dec 2026 on The Inroad's Ireland tracker (Dublin). Policy project internship in TikTok's Global Monetization Product & Technology team. Duration, start month, eligibility and deadline not stated; TikTok's similar policy project internships elsewhere ask for at least 3 months and review applications on a rolling basis — search the title on lifeattiktok.com to apply.",
+   "status": "active"
+  },
+  {
+   "id": "L191",
+   "title": "Intern Position – EIA and Water",
+   "company": "SLR Consulting",
+   "field": "Engineering",
+   "type": "Off-cycle",
+   "area": "Dublin",
+   "duration": "Not stated",
+   "eligibility": "unknown",
+   "deadline": "2026-12-18",
+   "opens": null,
+   "posted": "2026-12-14",
+   "source": "iAgora",
+   "sourceUrl": "https://www.iagora.com/work/en/offer/internship-ireland-it/6677584",
+   "applyUrl": "https://www.iagora.com/work/en/offer/internship-ireland-it/6677584",
+   "contact": "Careers / early-careers team via the apply page",
+   "pay": null,
+   "notes": "Environmental consultancy internship in SLR's Environmental Impact Assessment (EIA) and water team, Dublin. Posted on iAgora 10 Dec 2026; closes 18 Dec 2026, interviews planned for January. Must be a current degree student (not open to graduates); year of study, duration and start date not stated. Apply via iAgora (registration required) or SLR's careers site.",
    "status": "active"
   }
  ]
