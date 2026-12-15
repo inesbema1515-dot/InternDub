@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T06:48:46Z",
- "count": 36,
+ "updated": "2026-12-15T06:48:46Z",
+ "count": 37,
  "hackathons": [
   {
    "id": "H001",
@@ -874,6 +874,31 @@
    "notes": "Free weekend startup hackathon, listed under NDRC's '2026 Hackathons'. Places were limited (register interest). NDRC also runs free one-day 'Startup Sprint' events; dates aren't on its site, so email programmes@ndrc.ie.",
    "status": "active",
    "posted": "2026-12-14"
+  },
+  {
+   "id": "H037",
+   "name": "Hack to the Future (Matrix NI, NI Science Festival)",
+   "organiser": "Matrix – Northern Ireland Science Industry Panel",
+   "start": null,
+   "end": null,
+   "expected": "Feb 2027",
+   "city": "Belfast",
+   "venue": "Last edition: Ulster University Belfast",
+   "format": "In-person",
+   "audience": "Students, technologists, designers, researchers, policymakers and future-thinkers; 18+ only",
+   "tags": [
+    "Future tech",
+    "Ideas / pitching",
+    "free"
+   ],
+   "prize": "2026 edition: £300 prize pot",
+   "regDeadline": null,
+   "url": "https://matrixni.org/hack-to-the-future-with-matrix/",
+   "source": "Matrix NI",
+   "sourceUrl": "https://matrixni.org/hack-to-the-future-with-matrix/",
+   "notes": "Free one-day hackathon run as part of the Northern Ireland Science Festival. The 2026 edition was on Sat 21 Feb 2026 at Ulster University Belfast, with lunch and a pizza supper; limited capacity, registration essential. A 2027 edition has not been announced; February is expected if it returns with the Science Festival.",
+   "status": "active",
+   "posted": "2026-12-15"
   }
  ]
 }

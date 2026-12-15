@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T06:48:46Z",
- "count": 190,
+ "updated": "2026-12-15T06:48:46Z",
+ "count": 192,
  "listings": [
   {
    "id": "L001",
@@ -2868,7 +2868,7 @@
    "pay": null,
    "opens": null,
    "posted": "2026-11-28",
-   "status": "active",
+   "status": "removed",
    "eligibility": "unknown",
    "deadline": "2026-12-10",
    "id": "L145",
@@ -2880,7 +2880,7 @@
    "source": "The Inroad",
    "sourceUrl": "https://www.the-inroad.com/companies/adobe",
    "applyUrl": "https://careers.adobe.com/us/en/search-results?keywords=intern%20finance%20dublin",
-   "notes": "2027 finance internship at Adobe's Dublin office. The Inroad lists the application deadline as 10 Dec 2026; duration and eligibility aren't shown, so check the posting on Adobe's careers site."
+   "notes": "2027 finance internship at Adobe's Dublin office. The Inroad lists the application deadline as 10 Dec 2026; duration and eligibility aren't shown, so check the posting on Adobe's careers site. Checked 15 Dec 2026: The Inroad lists Adobe's 2027 Ireland internship as no longer open (closed 10 Dec 2026)."
   },
   {
    "area": "Dublin",
@@ -3800,6 +3800,46 @@
    "contact": "Careers / early-careers team via the apply page",
    "pay": null,
    "notes": "Environmental consultancy internship in SLR's Environmental Impact Assessment (EIA) and water team, Dublin. Posted on iAgora 10 Dec 2026; closes 18 Dec 2026, interviews planned for January. Must be a current degree student (not open to graduates); year of study, duration and start date not stated. Apply via iAgora (registration required) or SLR's careers site.",
+   "status": "active"
+  },
+  {
+   "id": "L192",
+   "title": "JD Young Finance Internships – Accounts Receivable Specialist / Order-to-Cash Expert",
+   "company": "JD.com (Jingdong)",
+   "field": "Finance",
+   "type": "Off-cycle",
+   "area": "Dublin",
+   "duration": "3 months (programme description says 3–6 months)",
+   "eligibility": "unknown",
+   "deadline": null,
+   "opens": null,
+   "posted": "2026-12-15",
+   "source": "iAgora",
+   "sourceUrl": "https://www.iagora.com/work/en/offer/internship-ireland-logistics/6667833",
+   "applyUrl": "https://www.iagora.com/work/en/offer/internship-ireland-logistics/6667833",
+   "contact": "Careers / early-careers team via the apply page",
+   "pay": null,
+   "notes": "Two finance-operations internships in JD's 'JD Young' programme in Dublin, both posted 9 Dec 2026: Accounts Receivable Specialist (reconciling logistics bills, tracking receivables ageing and bad debt, settlement reports) and Order-to-Cash Expert (https://www.iagora.com/work/en/offer/internship-ireland-logistics/6667830; reconciliations, settlement process automation, compliance monitoring). Background in finance, accounting, economics, business, maths, statistics or supply chain; strong Excel; fluent English. Start date, deadline and pay not stated. Apply via iAgora (registration required). See also L084.",
+   "status": "active"
+  },
+  {
+   "id": "L193",
+   "title": "WBLP DCO Tech – Work Based Learning Programme, Data Center Technician",
+   "company": "Amazon (AWS)",
+   "field": "Engineering",
+   "type": "Off-cycle",
+   "area": "Dublin",
+   "duration": "14 weeks, full-time (40 h/week)",
+   "eligibility": "unknown",
+   "deadline": "rolling",
+   "opens": null,
+   "posted": "2026-12-15",
+   "source": "iAgora",
+   "sourceUrl": "https://www.iagora.com/work/en/offer/internship-ireland-it/6684187",
+   "applyUrl": "https://www.iagora.com/work/en/offer/internship-ireland-it/6684187",
+   "contact": "Careers / early-careers team via the apply page",
+   "pay": null,
+   "notes": "Posted 12 Dec 2026. Hands-on learning programme in AWS's Dublin data centres: troubleshooting servers (motherboards, RAM, CPUs, GPUs), network issues (link failures, optics, switches), replacing drives, shadowing AWS technicians and working on tickets to SLAs. Requires a high school diploma or equivalent plus STEM or vocational coursework; no year of study stated. Onsite; applications reviewed on a rolling basis. Start date and pay not stated.",
    "status": "active"
   }
  ]
