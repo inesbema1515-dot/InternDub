@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T06:48:46Z",
- "count": 47,
+ "updated": "2026-12-16T06:45:00Z",
+ "count": 49,
  "scholarships": [
   {
    "id": "S001",
@@ -941,6 +941,46 @@
    "notes": "Hasta 10 ayudas. La ronda 2026-27 cerró el 18 feb 2026 a las 14:00. La convocatoria 2027-28 aún no está publicada (fechas sin anunciar). Revisa en las bases si un grado de universidad extranjera cumple el requisito de titulación. Se solicita online en la sección «Convocatorias con plazo abierto».",
    "status": "active",
    "posted": "2026-12-14"
+  },
+  {
+   "id": "S048",
+   "country": "ES",
+   "name": "Becas Cuatrecasas para estudiantes de Derecho",
+   "provider": "Fundación Cuatrecasas",
+   "level": "Undergraduate",
+   "category": "Need-based",
+   "amount": "4.000 € brutos por beca (6 becas)",
+   "who": "Estudiantes de Grado en Derecho o doble grado con Derecho en una universidad pública española, residentes en España, con beca MEC o autonómica el curso anterior y buen expediente (EBAU ≥7,5 en primer curso; media ≥7 doble grado o ≥7,5 Derecho)",
+   "deadline": "2027-01-31",
+   "opens": null,
+   "nextRound": "Oct 2027",
+   "abroadOK": "no",
+   "applyUrl": "https://www.cuatrecasas.com/es/spain/firma/actividades-fundacion",
+   "source": "Fundación Cuatrecasas",
+   "sourceUrl": "https://www.cuatrecasas.com/media_repository/docs/firma/esp/Becas_Cuatrecasas_Bases_convocatoria_2027.pdf",
+   "notes": "Plazo abierto del 5 oct 2026 al 31 ene 2027 (23:59). Se solicita con el formulario de la web de Cuatrecasas («Únete a nosotros»); la documentación va a becas.cuatrecasas@fundacioncuatrecasas.com. Solo para universidades públicas españolas; el importe puede cubrir estancias de movilidad internacional no financiadas por otros programas.",
+   "status": "active",
+   "posted": "2026-12-16"
+  },
+  {
+   "id": "S049",
+   "country": "IE",
+   "name": "HRB Summer Student Scholarships (SS) 2027",
+   "provider": "Health Research Board",
+   "level": "Undergraduate",
+   "category": "Research",
+   "amount": "€400 per week for 6–8 weeks (tax-free for full-time undergraduates)",
+   "who": "Undergraduates on an NFQ Level 8 degree on the island of Ireland, not in first or final year, doing on-site health or social care research (patient-oriented, health services or population health) with an eligible supervisor",
+   "deadline": "2026-11-12",
+   "opens": null,
+   "nextRound": "Sep 2027",
+   "abroadOK": "na",
+   "applyUrl": "https://grants.hrb.ie",
+   "source": "Health Research Board",
+   "sourceUrl": "https://www.hrb.ie/wp-content/uploads/2026/08/SS-2027-Guidance-notes.pdf",
+   "notes": "2027 round opened 14 Sep and closed 12 Nov 2026 (13:00); outcomes due mid-Feb 2027, at least 50 awards. Projects run between 7 Jun and 17 Sep 2027. Apply through HRB GEMS with a supervisor at an HRB-approved host institution. Next round expected to open around Sep 2027.",
+   "status": "active",
+   "posted": "2026-12-16"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T06:48:46Z",
- "count": 37,
+ "updated": "2026-12-16T06:45:00Z",
+ "count": 38,
  "hackathons": [
   {
    "id": "H001",
@@ -899,6 +899,32 @@
    "notes": "Free one-day hackathon run as part of the Northern Ireland Science Festival. The 2026 edition was on Sat 21 Feb 2026 at Ulster University Belfast, with lunch and a pizza supper; limited capacity, registration essential. A 2027 edition has not been announced; February is expected if it returns with the Science Festival.",
    "status": "active",
    "posted": "2026-12-15"
+  },
+  {
+   "id": "H038",
+   "name": "Merch Hackathon",
+   "organiser": "DCU:Innovate Catalyst",
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "expected": null,
+   "city": "Dublin",
+   "venue": "Spark Space, Dublin (DCU:Innovate Catalyst; map on the Luma page)",
+   "format": "In-person",
+   "audience": "Students who draw or design — especially art, design, multimedia, marketing and communications students",
+   "tags": [
+    "Design",
+    "Marketing",
+    "Student",
+    "free"
+   ],
+   "prize": "€200 cash and the winning design is produced as Catalyst merch",
+   "regDeadline": null,
+   "url": "https://luma.com/dnug2y60",
+   "source": "hackathonhub.eu / Luma",
+   "sourceUrl": "https://hackathonhub.eu/events/merch-hackathon-dublin-2027",
+   "notes": "One-evening design hackathon: teams get a real brief, ask questions, develop concepts and pitch merch designs for Catalyst. Register on Luma; no fee mentioned. Time not yet shown on the Luma page.",
+   "status": "active",
+   "posted": "2026-12-16"
   }
  ]
 }
