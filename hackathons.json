@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:45:00Z",
+ "updated": "2026-12-17T06:50:00Z",
  "count": 38,
  "hackathons": [
   {
@@ -552,32 +552,6 @@
    "posted": "2026-11-17"
   },
   {
-   "id": "H024",
-   "name": "EUDIS Defence Hackathon Ireland",
-   "organiser": "EUDIS / DCU:Innovate (Dept. of Defence, Deloitte, TensorX)",
-   "start": "2026-10-15",
-   "end": "2026-10-17",
-   "expected": null,
-   "city": "Dublin",
-   "venue": "DCU:Innovate Hub, DCU",
-   "format": "In-person",
-   "audience": "Developers, startups, university teams",
-   "tags": [
-    "Defence",
-    "Drones",
-    "Space",
-    "Cybersecurity"
-   ],
-   "prize": "€20,000 prize pot + EUDIS mentoring",
-   "regDeadline": null,
-   "url": "https://www.dcu.ie/dcu-community/news/2026/oct/dcuinnovate-hub-hosts-irelands-first-defence-hackathon",
-   "source": "DCU News",
-   "sourceUrl": "https://www.dcu.ie/dcu-community/news/2026/oct/dcuinnovate-hub-hosts-irelands-first-defence-hackathon",
-   "notes": "Ireland's first defence hackathon (~120 participants, 20 teams), part of Ireland's EU Council Presidency programme. Not yet confirmed as recurring in Ireland.",
-   "status": "active",
-   "posted": "2026-11-17"
-  },
-  {
    "id": "H025",
    "name": "Pressure Cooker – Dublin Startup Hackathon",
    "organiser": "Baseline + Give(a)Go (Dublin AI Week)",
@@ -925,6 +899,32 @@
    "notes": "One-evening design hackathon: teams get a real brief, ask questions, develop concepts and pitch merch designs for Catalyst. Register on Luma; no fee mentioned. Time not yet shown on the Luma page.",
    "status": "active",
    "posted": "2026-12-16"
+  },
+  {
+   "id": "H039",
+   "name": "Multimodal Data Build Day",
+   "organiser": "Give(a)Go",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "expected": null,
+   "city": "Dublin",
+   "venue": "Baseline, 3rd Floor, 61 Thomas Street, The Liberties, Dublin 8",
+   "format": "In-person",
+   "audience": "AI builders and developers (host approval required; must stay the full day)",
+   "tags": [
+    "AI",
+    "Multimodal",
+    "Build day",
+    "free"
+   ],
+   "prize": null,
+   "regDeadline": null,
+   "url": "https://luma.com/multimodal-data",
+   "source": "allai.events / Luma",
+   "sourceUrl": "https://allai.events/event/multimodal-data-build-day",
+   "notes": "One-day hackathon-style build event (11:00–17:00) to prototype multimodal AI apps. Partners provide usage credits; no prizes listed. Limited places — request to join on Luma.",
+   "status": "active",
+   "posted": "2026-12-17"
   }
  ]
 }

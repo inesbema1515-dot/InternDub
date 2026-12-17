@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:45:00Z",
+ "updated": "2026-12-17T06:50:00Z",
  "count": 49,
  "scholarships": [
   {
@@ -531,14 +531,14 @@
    "category": "Teaching abroad",
    "amount": "Asignación mensual",
    "who": "Graduados o estudiantes de último curso que quieran enseñar español fuera",
-   "deadline": "2027-01-15",
+   "deadline": null,
    "opens": null,
    "nextRound": "Ene 2028",
    "abroadOK": "yes",
    "applyUrl": "https://www.educacionfpydeportes.gob.es/",
    "source": "tus-ayudas.es",
    "sourceUrl": "https://tus-ayudas.es/wp-content/uploads/2026/09/calendario-becas-2026-2027.pdf",
-   "notes": "En la edición anterior el plazo fue del 1 dic al 15 ene; la convocatoria 2027-28 aún no se ha publicado. Confírmala en el BOE. 700–1.870 €/mes según país.",
+   "notes": "La convocatoria 2027-28 aún no se ha publicado (comprobado 17 dic 2026). En la edición anterior el plazo fue del 1 dic al 15 ene; confírmalo en el BOE. 700–1.870 €/mes según país.",
    "status": "active",
    "posted": "2026-11-16"
   },
@@ -549,16 +549,16 @@
    "provider": "Comunidad de Madrid",
    "level": "Undergraduate",
    "category": "Merit",
-   "amount": "Ayuda por excelencia académica",
+   "amount": "2.100 € (última convocatoria)",
    "who": "Estudiantes en universidades de Madrid con expediente excelente",
-   "deadline": "2027-01-29",
-   "opens": "2027-01-09",
+   "deadline": null,
+   "opens": null,
    "nextRound": "Ene 2027",
    "abroadOK": "no",
    "applyUrl": "https://www.comunidad.madrid/",
    "source": "tus-ayudas.es",
    "sourceUrl": "https://tus-ayudas.es/wp-content/uploads/2026/09/calendario-becas-2026-2027.pdf",
-   "notes": "Fechas basadas en la última convocatoria (9–29 ene). Confírmalas en el BOCM.",
+   "notes": "Convocatoria 2027 anunciada pero aún no publicada (FEDMA, 14 dic 2026). El año pasado el plazo fue del 9 al 29 de enero; 2.100 € por beca. Confírmalo en el BOCM.",
    "status": "active",
    "posted": "2026-11-16"
   },
@@ -758,7 +758,7 @@
    "applyUrl": "https://sede.ciencia.gob.es/",
    "source": "BOE",
    "sourceUrl": "https://boe.es/boe/dias/2026/11/17/pdfs/BOE-B-2026-37866.pdf",
-   "notes": "Primera convocatoria (curso 2026-27): 2.300 ayudas, 115 reservadas a estudiantes con discapacidad ≥33 %. Plazo: un mes desde el extracto en el BOE del 17 nov 2026 (hasta aprox. 17 dic). Se solicita en la sede electrónica del Ministerio con certificado de plaza SICUE, certificado académico, matrícula y empadronamiento. Solo para movilidad entre universidades españolas.",
+   "notes": "Primera convocatoria (curso 2026-27): 2.300 ayudas, 115 reservadas a estudiantes con discapacidad ≥33 %. Plazo: un mes desde el extracto en el BOE del 17 nov 2026 (hasta aprox. 17 dic). Se solicita en la sede electrónica del Ministerio con certificado de plaza SICUE, certificado académico, matrícula y empadronamiento. Solo para movilidad entre universidades españolas. Plazo termina hoy, 17 dic 2026.",
    "status": "active",
    "posted": "2026-11-20"
   },
