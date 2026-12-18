@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T06:50:00Z",
- "count": 49,
+ "updated": "2026-12-18T06:47:15Z",
+ "count": 50,
  "scholarships": [
   {
    "id": "S001",
@@ -981,6 +981,26 @@
    "notes": "2027 round opened 14 Sep and closed 12 Nov 2026 (13:00); outcomes due mid-Feb 2027, at least 50 awards. Projects run between 7 Jun and 17 Sep 2027. Apply through HRB GEMS with a supervisor at an HRB-approved host institution. Next round expected to open around Sep 2027.",
    "status": "active",
    "posted": "2026-12-16"
+  },
+  {
+   "id": "S050",
+   "country": "IE",
+   "name": "Japanese Government (MEXT) Undergraduate & Research Student Scholarships",
+   "provider": "Government of Japan / Dept. of Further and Higher Education (DFHERIS) & Embassy of Japan in Ireland",
+   "level": "Both",
+   "category": "Postgraduate abroad",
+   "amount": "Tuition, exam and matriculation fees, return flights, plus monthly allowance (JPY117,000 undergraduate; JPY143,000–145,000 research), subject to change",
+   "who": "Irish nationals: undergraduate track for secondary-school graduates (generally born on/after 2 Apr 2002); research track for bachelor's graduates going to postgraduate study in Japan (generally born on/after 2 Apr 1992)",
+   "deadline": "2026-06-02",
+   "opens": null,
+   "nextRound": "Spring 2027",
+   "abroadOK": "na",
+   "applyUrl": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/services/2027-japanese-government-mext-undergraduate-and-research-scholarships/",
+   "source": "gov.ie",
+   "sourceUrl": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/services/2027-japanese-government-mext-undergraduate-and-research-scholarships/",
+   "notes": "2027 round (departure Apr or Sep/Oct 2027) closed 2 June 2026; applications by email to Scholarships@dfheris.gov.ie, then Japanese exam and interview at the Embassy of Japan in late June. Fully funded study in Japan (4–7 years undergraduate incl. possible language year). Next round's dates not yet published — usually announced in spring.",
+   "status": "active",
+   "posted": "2026-12-18"
   }
  ]
 }

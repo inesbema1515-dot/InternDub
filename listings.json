@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T06:50:00Z",
- "count": 202,
+ "updated": "2026-12-18T06:47:15Z",
+ "count": 203,
  "listings": [
   {
    "id": "L001",
@@ -4040,6 +4040,26 @@
    "contact": "Careers / early-careers team via the apply page",
    "pay": "National minimum wage (2027 rate)",
    "notes": "Posted 16 Dec 2026. Procurement admin and compliance support at 15 Joyce Way, Park West; office 2–3 days a week during training. Business, procurement, supply chain or finance study desirable but not required; Excel skills desirable. Start date and deadline not stated.",
+   "status": "active"
+  },
+  {
+   "id": "L204",
+   "title": "Operations Human Resources Partner Intern (6 months) – 2027",
+   "company": "Amazon",
+   "field": "HR & People",
+   "type": "Off-cycle",
+   "area": "Dublin",
+   "duration": "6 months, full-time (40 h/week); start any time Jan–Sep 2027",
+   "eligibility": "penfinal",
+   "deadline": null,
+   "opens": null,
+   "posted": "2026-12-18",
+   "source": "iAgora",
+   "sourceUrl": "https://www.iagora.com/work/en/offer/internship-ireland-hr/6444017",
+   "applyUrl": "https://www.iagora.com/work/en/offer/internship-ireland-hr/6444017",
+   "contact": "Careers / early-careers team via the apply page",
+   "pay": "Competitive monthly salary (no figure given)",
+   "notes": "Penultimate- or final-year bachelor's/master's students in HR, Business, Psychology, Marketing, Social Sciences, Law or related; C1+ English; right to work in Ireland by start date. Relocation support mentioned. Originally posted 26 Sep 2026; still listed Dec 2026. Deadline not stated.",
    "status": "active"
   }
  ]

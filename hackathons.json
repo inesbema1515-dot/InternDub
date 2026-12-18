@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T06:50:00Z",
- "count": 38,
+ "updated": "2026-12-18T06:47:15Z",
+ "count": 39,
  "hackathons": [
   {
    "id": "H001",
@@ -925,6 +925,33 @@
    "notes": "One-day hackathon-style build event (11:00–17:00) to prototype multimodal AI apps. Partners provide usage credits; no prizes listed. Limited places — request to join on Luma.",
    "status": "active",
    "posted": "2026-12-17"
+  },
+  {
+   "id": "H040",
+   "name": "Grok Bot Hackathon Galway",
+   "organiser": "SpaceXSI for Galway (hosts Ayush Puri & Michael Okocha)",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "expected": null,
+   "city": "Galway",
+   "venue": "Ballinfoile Castlegar Neighbourhood Centre, Galway H91 PN50",
+   "format": "In-person",
+   "audience": "Open to everyone (free; host approval required)",
+   "tags": [
+    "AI",
+    "Grok",
+    "one-day",
+    "free",
+    "teams of 3"
+   ],
+   "prize": "Grok Bot credits for all builders; extra credits for the winning team",
+   "regDeadline": null,
+   "url": "https://luma.com/rw64w5u0",
+   "source": "hackathonhub.eu / Luma",
+   "sourceUrl": "https://hackathonhub.eu/events/grok-bot-hackathon-galway-galway-2027",
+   "notes": "One-day hackathon (08:30 coffee, 09:00 kick-off, winners 15:45): teams of three build with Grok Bot and pitch to judges. Solo attendees matched into teams on the day. Bring laptop and charger; food provided.",
+   "status": "active",
+   "posted": "2026-12-18"
   }
  ]
 }
