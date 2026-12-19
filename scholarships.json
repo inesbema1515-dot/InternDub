@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:47:15Z",
+ "updated": "2026-12-19T06:55:00Z",
  "count": 50,
  "scholarships": [
   {
@@ -751,14 +751,14 @@
    "category": "Mobility & Erasmus",
    "amount": "900 €/mes (hasta 8.100 € curso completo; +500 € si origen/destino insular, Ceuta o Melilla)",
    "who": "Estudiantes de grado presencial en universidad española con plaza SICUE 2026-27, ≥60 créditos superados, nota media ≥5 y matrícula de ≥30 créditos",
-   "deadline": "2026-12-17",
+   "deadline": "2026-12-31",
    "opens": null,
    "nextRound": "Otoño 2027",
    "abroadOK": "no",
    "applyUrl": "https://sede.ciencia.gob.es/",
-   "source": "BOE",
-   "sourceUrl": "https://boe.es/boe/dias/2026/11/17/pdfs/BOE-B-2026-37866.pdf",
-   "notes": "Primera convocatoria (curso 2026-27): 2.300 ayudas, 115 reservadas a estudiantes con discapacidad ≥33 %. Plazo: un mes desde el extracto en el BOE del 17 nov 2026 (hasta aprox. 17 dic). Se solicita en la sede electrónica del Ministerio con certificado de plaza SICUE, certificado académico, matrícula y empadronamiento. Solo para movilidad entre universidades españolas. Plazo termina hoy, 17 dic 2026.",
+   "source": "tus-ayudas.es",
+   "sourceUrl": "https://tus-ayudas.es/becas/calendario",
+   "notes": "Primera convocatoria (curso 2026-27): 2.300 ayudas, 115 reservadas a estudiantes con discapacidad ≥33 %. Plazo: un mes desde el extracto en el BOE del 17 nov 2026 (hasta aprox. 17 dic). Se solicita en la sede electrónica del Ministerio con certificado de plaza SICUE, certificado académico, matrícula y empadronamiento. Solo para movilidad entre universidades españolas. Actualización 19 dic 2026: tus-ayudas.es indica que el plazo se ha ampliado hasta el 31 dic 2026 (no confirmado aún en BOE/sede; compruébalo antes de contar con ello).",
    "status": "active",
    "posted": "2026-11-20"
   },
