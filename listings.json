@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T06:55:00Z",
- "count": 205,
+ "updated": "2026-12-20T06:46:49Z",
+ "count": 207,
  "listings": [
   {
    "id": "L001",
@@ -4100,6 +4100,46 @@
    "contact": "Careers / early-careers team via the apply page",
    "pay": "Paid (amount not stated)",
    "notes": "For students currently enrolled in Construction Management, Civil Engineering or a related degree; strong academics, numeracy and MS Office expected; prior site experience an advantage but not required. Deadline not stated.",
+   "status": "active"
+  },
+  {
+   "id": "L207",
+   "title": "2027 Intern – ABS (Asset-Backed Securities), Dublin",
+   "company": "KBRA UK (Kroll Bond Rating Agency)",
+   "field": "Finance",
+   "type": "Off-cycle",
+   "area": "Dublin City",
+   "duration": "Not stated",
+   "eligibility": "unknown",
+   "deadline": null,
+   "opens": null,
+   "posted": "2026-12-20",
+   "source": "The Inroad",
+   "sourceUrl": "https://www.the-inroad.com/summer-internships/ireland",
+   "applyUrl": "https://job-boards.greenhouse.io/krollbondratingagency",
+   "contact": "Careers / early-careers team via the apply page",
+   "pay": null,
+   "notes": "ABS ratings team internship at KBRA's Dublin office, listed as opening 18 Dec 2026 on The Inroad's Ireland tracker. Duration, pay and deadline not stated. Previous KBRA Dublin intern roles required the right to work in Ireland without sponsorship. See also L187–L189, L201–L202.",
+   "status": "active"
+  },
+  {
+   "id": "L208",
+   "title": "Tax Actuary Summer Intern 2027",
+   "company": "PwC Ireland",
+   "field": "Finance",
+   "type": "Summer",
+   "area": "Dublin",
+   "duration": "Not stated",
+   "eligibility": "unknown",
+   "deadline": null,
+   "opens": null,
+   "posted": "2026-12-20",
+   "source": "The Inroad",
+   "sourceUrl": "https://www.the-inroad.com/summer-internships/ireland",
+   "applyUrl": "https://www.pwc.ie/careers-ie/students/summer-internships.html",
+   "contact": "Careers / early-careers team via the apply page",
+   "pay": null,
+   "notes": "New actuarial-tax stream of PwC's 2027 summer internship, listed as opening 18 Dec 2026 on The Inroad's Ireland tracker. Deadline for this stream not stated; PwC's main 2027 summer programme (L065) closes 29 Jan 2027.",
    "status": "active"
   }
  ]
