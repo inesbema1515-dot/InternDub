@@ -3,7 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>InternDub · every internship in Dublin</title>
+<title>InternDub — Every internship in Dublin, in one feed</title>
+<meta name="description" content="InternDub gathers every internship, scholarship and hackathon in Dublin into one searchable feed, updated every morning. Filter by your year of study and see what you can actually apply to.">
+<meta name="theme-color" content="#05070f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="InternDub — Every internship in Dublin, in one feed">
+<meta property="og:description" content="Internships, scholarships and hackathons in Dublin, updated every morning. Filter by your year and track your applications.">
+<meta property="og:site_name" content="InternDub">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'><rect width='32' height='32' rx='9' fill='%233d4ef5'/><path d='M16 5.2a5.3 5.3 0 0 1 5.3 5.3c0 3.7-5.3 8.3-5.3 8.3s-5.3-4.6-5.3-8.3A5.3 5.3 0 0 1 16 5.2z' fill='%23d8f064'/><circle cx='16' cy='10.5' r='1.9' fill='%233d4ef5'/><rect x='13.7' y='20.6' width='4.6' height='6.6' rx='2.3' fill='%23fff'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
@@ -457,6 +465,184 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   .cmpbar .chips{display:none}
   .kpi .n{font-size:32px}
 }
+
+/* ===== v3 · professional layer (Auxia-style dark hero, clean nav, product preview) ===== */
+:root{--night:#05070f;--night2:#0b1020;--nline:rgba(255,255,255,.09);--nmuted:#9aa3b8}
+.eyebrow::before,.hero .wrap>div>.lab::before{content:none}
+.job:hover .bc::after{animation:none;opacity:0}
+.job:hover .av{transform:none}
+/* nav */
+.nav{position:sticky;top:0;margin:0;padding:0;background:var(--night);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--nline)}
+.nav-in{max-width:1220px;height:64px;padding:0 24px;background:none;border:0;border-radius:0;box-shadow:none;gap:20px}
+.brand{align-items:center;gap:10px;color:#fff}
+.brand .logo{width:30px;height:30px;flex:none;display:block}
+.brand .wm{font-size:19px;font-weight:700;letter-spacing:-.03em;color:#fff}
+.brand .wm b{font-weight:800;color:#c9d0ff}
+.links{margin-left:28px;gap:2px}
+.links a{color:#c6ccdb;font-weight:500;font-size:14.5px;padding:8px 12px;border:0;border-radius:8px}
+.links a:hover{color:#fff;background:rgba(255,255,255,.06);border:0}
+.links a.on{background:rgba(255,255,255,.1);color:#fff}
+.links a.hk{background:none;border:0;font-weight:500}
+.links a.hk.on{background:rgba(255,255,255,.1);color:#fff}
+.links a.hk svg{display:none}
+.links a.hk::after{content:"New";font-size:10.5px;font-weight:700;background:var(--lime);color:var(--ink);border-radius:999px;padding:1px 7px;margin-left:4px}
+.links sup{color:var(--lime)}
+.nav-cta{margin-left:auto;height:38px;padding:0 16px;font-size:14px;border-radius:10px;background:#fff;color:var(--night);border:0;font-weight:600}
+.nav-cta:hover{background:#e8ebff;transform:none}
+/* hero */
+.hero{background:var(--night);color:#fff;margin:0;padding:84px 0 0;overflow:hidden;isolation:isolate}
+.hero::before{inset:-20% -10% auto -10%;height:900px;animation:none;background:radial-gradient(42% 46% at 50% 0%,rgba(61,78,245,.55) 0,transparent 70%),radial-gradient(30% 34% at 18% 30%,rgba(92,196,154,.18) 0,transparent 70%),radial-gradient(30% 34% at 84% 34%,rgba(155,140,255,.22) 0,transparent 70%);z-index:-1}
+.hero::after{background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(60% 50% at 50% 20%,#000 0,transparent 75%);mask-image:radial-gradient(60% 50% at 50% 20%,#000 0,transparent 75%);z-index:-1}
+.hero .wrap.hero-in{display:flex;flex-direction:column;align-items:center;text-align:center}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:6px 8px 6px 14px;border:1px solid var(--nline);border-radius:999px;background:rgba(255,255,255,.04);color:#d6dbea;font-size:13.5px;text-decoration:none;animation:fade .8s .1s ease both}
+.pill i{width:7px;height:7px;border-radius:50%;background:#5ce1a0;box-shadow:0 0 0 4px rgba(92,225,160,.18)}
+.pill .pa{background:rgba(255,255,255,.08);border-radius:999px;padding:2px 10px;color:#fff;font-weight:600}
+.hero h1{color:#fff;font-size:clamp(44px,6.2vw,84px);line-height:1;letter-spacing:-.045em;font-weight:700;margin:26px 0 22px;max-width:20ch}
+.hero h1 em{color:transparent;background:linear-gradient(90deg,#aab4ff,#d8f064);-webkit-background-clip:text;background-clip:text;font-size:1.06em;padding:0 .04em}
+.hero .lede{color:var(--nmuted);font-size:18.5px;max-width:52ch;margin:0 auto 32px;line-height:1.55}
+.hero .cta{justify-content:center}
+.hero .btn{height:48px;border-radius:12px;font-weight:600}
+.hero .btn.pri{background:#fff;color:var(--night);border:0}
+.hero .btn.pri:hover{background:#e8ebff}
+.hero .btn.gd{border:1px solid var(--nline);color:#fff;background:rgba(255,255,255,.04)}
+.hero .btn.gd:hover{background:rgba(255,255,255,.09)}
+/* product preview */
+.preview{margin-top:64px;width:min(1040px,100%);border-radius:18px;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.02));padding:1px;box-shadow:0 40px 120px -30px rgba(61,78,245,.55),0 0 0 1px var(--nline);animation:fade 1s .45s ease both;text-align:left}
+.pv-in{background:var(--night2);border-radius:17px;overflow:hidden}
+.pv-bar{display:flex;align-items:center;gap:7px;padding:12px 16px;border-bottom:1px solid var(--nline);font-family:var(--mono);font-size:12px;color:#6f788f}
+.pv-bar i{width:10px;height:10px;border-radius:50%;background:#2a3046}
+.pv-bar span{margin-left:12px}
+.pv-body{display:grid;grid-template-columns:1fr 260px;gap:16px;padding:18px}
+.pv-search{display:flex;align-items:center;gap:10px;height:46px;border:1px solid var(--nline);border-radius:12px;padding:0 8px 0 14px;color:#6f788f;font-size:14.5px;margin-bottom:12px}
+.pv-search svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2}
+.pv-search b{margin-left:auto;font-weight:600;font-size:12.5px;color:#d8f064;background:rgba(216,240,100,.1);border:1px solid rgba(216,240,100,.25);border-radius:8px;padding:4px 10px}
+.pv-list{display:flex;flex-direction:column;gap:8px;min-height:292px}
+.pv-row{display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;padding:12px 14px;border:1px solid var(--nline);border-radius:12px;background:rgba(255,255,255,.02);animation:pvin .5s ease both}
+.pv-row:nth-child(2){animation-delay:.06s}.pv-row:nth-child(3){animation-delay:.12s}.pv-row:nth-child(4){animation-delay:.18s}
+@keyframes pvin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.pv-row.hot{border-color:rgba(61,78,245,.7);background:rgba(61,78,245,.12);box-shadow:0 0 0 4px rgba(61,78,245,.12)}
+.pv-row .av{width:40px;height:40px;border-radius:10px;border:0;font-size:13px}
+.pv-t{min-width:0}
+.pv-t b{display:block;color:#fff;font-weight:600;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pv-t small{color:#7d869c;font-size:12.5px}
+.pv-tag{font-size:12px;font-weight:600;color:#c6ccdb;border:1px solid var(--nline);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.pv-row.hot .pv-tag{color:#5ce1a0;border-color:rgba(92,225,160,.4);background:rgba(92,225,160,.08)}
+.pv-side{display:flex;flex-direction:column;gap:12px}
+.pv-card{border:1px solid var(--nline);border-radius:12px;padding:16px;background:rgba(255,255,255,.02)}
+.pv-card small{display:block;font-size:12px;color:#7d869c;font-weight:500}
+.pv-card b{display:block;font-size:40px;font-weight:700;letter-spacing:-.04em;color:#fff;margin:6px 0 2px;line-height:1}
+.pv-card b.sm{font-size:16px;letter-spacing:-.01em;line-height:1.3;margin:8px 0 4px}
+.pv-card span{font-size:12.5px;color:#7d869c}
+.pv-spark{display:flex;align-items:flex-end;gap:4px;height:44px;margin-top:10px}
+.pv-spark i{flex:1;background:linear-gradient(180deg,#6b78ff,#3d4ef5);border-radius:3px 3px 0 0;opacity:.85}
+/* stats + logos */
+.hero .kpis{margin:72px 0 0;border-top:1px solid var(--nline)}
+.hero .kpi{border-right:1px solid var(--nline);padding:24px 20px 22px 0}
+.hero .kpi+.kpi{padding-left:24px}
+.hero .kpi:last-child{border-right:0}
+.hero .kpi .n{color:#fff;font-weight:700;font-size:38px;letter-spacing:-.04em}
+.hero .kpi .l{font-family:var(--sans);font-size:13.5px;color:var(--nmuted)}
+.hero .kpi:hover .n,.hero .kpi.on .n{color:#aab4ff}
+.hero .kpi.on .l{color:#fff}
+.hero .kpi.on .l::before{color:#d8f064}
+.logos{display:flex;align-items:center;gap:24px;border-top:1px solid var(--nline);padding:0 24px;max-width:1220px;margin:0 auto}
+.logos-lab{flex:none;font-size:13px;color:#6f788f;padding:22px 0}
+.logos .ticker{flex:1;background:none;border:0;color:#8a93a8;font-family:var(--sans);font-size:16px;letter-spacing:-.01em;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.logos .tk-track{padding:22px 0;animation-duration:70s}
+.logos .tk-track span{border:0;padding:0 26px;font-weight:600}
+/* section headings a touch calmer */
+.sh h2{letter-spacing:-.045em;font-weight:800}
+.dep{background:var(--night);border-top:1px solid var(--nline);margin-top:0}
+/* footer */
+.site-foot{background:var(--night);color:var(--nmuted);border:0;margin-top:72px;padding:64px 0 28px;font-size:14px}
+.site-foot .wrap.f-top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px;align-items:start}
+.f-brand .brand{margin-bottom:14px}
+.f-brand p{margin:0 0 10px;max-width:34ch;line-height:1.55}
+.f-brand #foot-upd{font-size:12.5px;color:#6f788f}
+.f-col h4{margin:0 0 12px;color:#fff;font-size:13.5px;font-weight:600}
+.f-col a{display:block;color:var(--nmuted);text-decoration:none;padding:4px 0}
+.f-col a:hover{color:#fff}
+.site-foot .wrap.f-legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:48px;padding-top:22px;border-top:1px solid var(--nline);font-size:12.5px;color:#6f788f}
+.f-legal span:last-child{max-width:62ch}
+@media (max-width:980px){
+  .links{display:none}
+  .nav-in{gap:12px}
+  .pv-body{grid-template-columns:1fr}
+  .pv-side{flex-direction:row}.pv-side .pv-card{flex:1}
+  .hero .kpi:nth-child(2){border-right:0}.hero .kpi:nth-child(3){padding-left:0}.hero .kpi:nth-child(n+3){border-top:1px solid var(--nline)}
+  .site-foot .wrap.f-top{grid-template-columns:1fr 1fr}
+  .f-brand{grid-column:1/-1}
+  .mnav{display:flex}
+}
+@media (max-width:640px){
+  .nav{padding:0}
+  .nav-in{padding:0 16px}
+  .hero{padding-top:56px}
+  .hero h1{font-size:44px}
+  .preview{margin-top:44px}
+  .pv-side{display:none}
+  .pv-list{min-height:0}
+  .pv-row{grid-template-columns:34px 1fr}
+  .pv-row .pv-tag{display:none}
+  .pv-row .av{width:34px;height:34px}
+  .logos-lab{display:none}
+  .hero .kpi .n{font-size:30px}
+}
+/* mobile view switcher */
+.mnav{display:none;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 16px;background:var(--night);border-bottom:1px solid var(--nline);position:sticky;top:64px;z-index:29}
+.mnav a{flex:none;color:#c6ccdb;text-decoration:none;font-size:13.5px;padding:6px 12px;border:1px solid var(--nline);border-radius:999px}
+.mnav a.on{background:#fff;color:var(--night);border-color:#fff}
+@media (max-width:980px){.mnav{display:flex}}
+@media (min-width:981px){.mnav{display:none!important}}
+.pv-search span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.pv-search b{flex:none}
+.logos .ticker{min-width:0;overflow:hidden}
+.mnav{width:100%;max-width:100vw;box-sizing:border-box}
+html,body{overflow-x:clip}
+.hk>*{min-width:0}.hk h4,.hk .org{overflow-wrap:anywhere}.hk .tagrow .tag{white-space:normal}
+@media (max-width:640px){.pill .pa{display:none}.nav-cta{height:34px;padding:0 12px;font-size:13px}}
+
+/* ===== scroll effects (photos from Unsplash) ===== */
+.ph{background:#1a2033 center/cover no-repeat}
+/* A · parallax columns (internships) */
+.par{background:var(--night);color:#fff;padding:24px 0 40px;border-top:1px solid var(--nline)}
+.par-cols{max-width:1220px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;height:1050px;overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(transparent,#000 10%,#000 86%,transparent);mask-image:linear-gradient(transparent,#000 10%,#000 86%,transparent)}
+.par .pcol{display:flex;flex-direction:column;gap:18px;will-change:transform}
+.par .pcol:nth-child(2){margin-top:-260px}
+.par .pc{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:var(--night2)}
+.par .pc .ph{position:absolute;inset:0}
+.par .pc span{position:absolute;left:14px;bottom:14px;font-size:13px;font-weight:600;background:rgba(5,7,15,.72);backdrop-filter:blur(8px);border:1px solid var(--nline);border-radius:999px;padding:5px 12px}
+.par-center{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;z-index:2}
+.par-center>div{pointer-events:auto;background:rgba(5,7,15,.8);backdrop-filter:blur(14px);border:1px solid var(--nline);border-radius:22px;padding:30px 36px;text-align:center;max-width:460px}
+.par-center b{display:block;font-size:68px;letter-spacing:-.05em;line-height:1;font-weight:700}
+.par-center small{display:block;color:var(--nmuted);font-size:15px;margin:8px 0 18px}
+.par-center .btn{height:44px;border-radius:12px;background:#fff;color:var(--night);border:0;font-weight:600}
+@media(max-width:700px){.par-cols{grid-template-columns:repeat(2,minmax(0,1fr));height:820px}.par .pcol:nth-child(3){display:none}.par-center b{font-size:52px}}
+/* B · stacking cards (hackathons) */
+.stk{margin:8px 0 40px}
+.stk .sc2{position:sticky;top:84px;height:min(66vh,560px);border-radius:26px;overflow:hidden;margin-bottom:32px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:var(--night);color:#fff;transform-origin:center top;will-change:transform;box-shadow:0 30px 80px -40px rgba(5,7,15,.6)}
+.stk .sc2 .ph{height:100%}
+.stk .tx{padding:clamp(22px,3.6vw,48px);display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.stk small{color:var(--nmuted);font-size:13.5px}
+.stk h3{font-size:clamp(26px,3.4vw,44px);line-height:1.05;letter-spacing:-.04em;margin:8px 0 12px;font-weight:700;text-wrap:balance}
+.stk p{color:var(--nmuted);margin:0;max-width:38ch}
+.stk .when{font-size:clamp(40px,5.4vw,72px);font-weight:700;letter-spacing:-.05em;line-height:1}
+.stk .when i{display:block;font-style:normal;font-size:15px;color:var(--lime);font-weight:600;letter-spacing:0;margin-top:8px}
+.stk .row{display:flex;gap:10px;flex-wrap:wrap;align-items:end;justify-content:space-between}
+.stk .btn{height:44px;border-radius:12px;background:#fff;color:var(--night);border:0;font-weight:600}
+@media(max-width:700px){.stk .sc2{grid-template-columns:1fr;grid-template-rows:38% 1fr;height:78vh}}
+/* C · zoom (scholarships) */
+.zm{width:100vw;margin-left:calc(50% - 50vw);height:230vh;position:relative;background:var(--night);color:#fff;margin-bottom:56px;margin-top:-72px}
+.zm-pin{position:sticky;top:64px;height:calc(100vh - 64px);display:grid;place-items:center;overflow:hidden}
+.zm-frame{position:relative;width:min(420px,70vw);height:min(290px,38vh);border-radius:28px;overflow:hidden}
+.zm-frame .ph{position:absolute;inset:-6%;transform:scale(1.12)}
+.zm-frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,15,.2),rgba(5,7,15,.78))}
+.zm-before{position:absolute;top:9vh;left:0;right:0;text-align:center;padding:0 24px;z-index:3}
+.zm-before h2,.zm-over h2{font-size:clamp(36px,5.6vw,80px);line-height:1;letter-spacing:-.045em;margin:0;font-weight:700;color:#fff}
+.zm-over{position:absolute;inset:0;display:grid;place-items:center;text-align:center;z-index:2;padding:24px;opacity:0}
+.zm-over p{color:#d6dbea;font-size:18px;margin:14px auto 0;max-width:46ch}
+@media (prefers-reduced-motion:reduce){.zm{height:auto}.zm-pin{position:relative;height:70vh}}
+
 @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
 </style>
 
@@ -489,34 +675,42 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <header class="nav">
   <div class="nav-in">
-    <a class="brand" href="#explore"><b>id<i>.</i></b><span class="cur" aria-hidden="true"></span><small>INTERNDUB · DUBLIN</small></a>
+    <a class="brand" href="#explore" aria-label="InternDub home"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#3d4ef5"/><path d="M16 5.2a5.3 5.3 0 0 1 5.3 5.3c0 3.7-5.3 8.3-5.3 8.3s-5.3-4.6-5.3-8.3A5.3 5.3 0 0 1 16 5.2z" fill="#d8f064"/><circle cx="16" cy="10.5" r="1.9" fill="#3d4ef5"/><rect x="13.7" y="20.6" width="4.6" height="6.6" rx="2.3" fill="#fff"/></svg><span class="wm">intern<b>dub</b></span></a>
     <nav class="links" aria-label="Main">
-      <a class="hk" href="#hackathons" data-view="hackathons"><svg class="i"><use href="#i-code"/></svg>Hackathons</a>
-      <a href="#explore" data-view="explore">Explore</a>
+      <a href="#explore" data-view="explore">Internships</a>
       <a href="#insights" data-view="insights">Insights</a>
+      <a href="#scholarships" data-view="scholarships">Scholarships</a>
+      <a class="hk" href="#hackathons" data-view="hackathons"><svg class="i"><use href="#i-code"/></svg>Hackathons</a>
       <a href="#swipe" data-view="swipe">This or that</a>
       <a href="#tracker" data-view="tracker">Tracker<sup id="trackN"></sup></a>
-      <a href="#scholarships" data-view="scholarships">Scholarships</a>
-      <a href="#about" data-view="about">The build</a>
+      <a href="#about" data-view="about">About</a>
     </nav>
+    <a class="btn nav-cta" href="#board">Find internships</a>
   </div>
 </header>
+<nav class="mnav" aria-label="Sections"><a href="#explore" data-view="explore">Internships</a><a href="#insights" data-view="insights">Insights</a><a href="#scholarships" data-view="scholarships">Scholarships</a><a href="#hackathons" data-view="hackathons">Hackathons</a><a href="#swipe" data-view="swipe">This or that</a><a href="#tracker" data-view="tracker">Tracker</a><a href="#about" data-view="about">About</a></nav>
 
 <!-- EXPLORE -->
 <div id="v-explore">
   <section class="hero">
-    <div class="wrap">
-      <div>
-        <div class="lab">01 — Internships in Dublin · 2027</div>
-        <div class="term" aria-hidden="true"><span class="pr">ines@dublin:~$</span><span id="typed"></span><span class="cur"></span></div>
-        <h1><span class="ln"><span>Every internship.</span></span><span class="ln"><span><em>One board.</em></span></span></h1>
-        <p class="lede">Big tech, banks, startups and everything in between, gathered from job boards and careers pages every morning. Pick your year and see what you can actually apply to.</p>
-        <div class="cta"><a class="btn pri" href="#board">Browse roles ↓</a><a class="btn" href="#swipe">Play this or that</a></div>
-      </div>
-      <div class="side">
-        <div class="sticker"><div class="lab">Fresh this week</div><b id="stkN">–</b><span>new roles added</span></div>
-        <span class="note">↙ <span id="syncTxt">checked every morning at 06:43</span></span>
-      </div>
+    <div class="wrap hero-in">
+      <a class="pill" href="#board"><i></i><span id="syncTxt">Updated every morning</span><span class="pa">See today's roles →</span></a>
+      <h1><span class="ln"><span>Every internship in Dublin.</span></span><span class="ln"><span><em>One feed.</em></span></span></h1>
+      <p class="lede">Big tech, banks, startups and everything in between, gathered from job boards and careers pages every morning. Pick your year and see what you can actually apply to.</p>
+      <div class="cta"><a class="btn pri" id="ctaN" href="#board">Browse all roles</a><a class="btn gd" href="#about">How it works</a></div>
+      <div class="preview" aria-hidden="true"><div class="pv-in">
+        <div class="pv-bar"><i></i><i></i><i></i><span>interndub · Dublin</span></div>
+        <div class="pv-body">
+          <div class="pv-main">
+            <div class="pv-search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>software, finance, marketing…</span><b>Any year</b></div>
+            <div class="pv-list" id="pvList"></div>
+          </div>
+          <div class="pv-side">
+            <div class="pv-card"><small>New this week</small><b id="stkN">–</b><span>roles added</span><div class="pv-spark" id="pvSpark"></div></div>
+            <div class="pv-card"><small>Closing next</small><b class="sm" id="pvNext">–</b><span id="pvNextD"></span></div>
+          </div>
+        </div>
+      </div></div>
     </div>
     <div class="wrap"><div class="kpis">
       <button class="kpi" data-quick="open" type="button"><span class="ic" style="background:var(--brand-soft);color:var(--brand)"><svg class="i"><use href="#i-brief"/></svg></span><span><div class="n" id="k-open">–</div><div class="l" id="k-open-s">open roles</div></span></button>
@@ -524,9 +718,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <button class="kpi" data-quick="soon" type="button"><span class="ic" style="background:var(--bad-soft);color:var(--bad)"><svg class="i"><use href="#i-alarm"/></svg></span><span><div class="n" id="k-soon">–</div><div class="l">closing in 14 days</div></span></button>
       <button class="kpi" data-quick="me" type="button"><span class="ic" style="background:var(--sun-soft);color:#8a6a00"><svg class="i"><use href="#i-user"/></svg></span><span><div class="n" id="k-me">–</div><div class="l" id="k-me-l">pick your year to see matches</div></span></button>
     </div></div>
+    <div class="logos"><span class="logos-lab">Roles from</span><div class="ticker" aria-hidden="true"><div class="tk-track" id="tickTrack"></div></div></div>
   </section>
 
-  <div class="ticker" aria-hidden="true"><div class="tk-track" id="tickTrack"></div></div>
+  <section class="par" aria-label="Dublin photos">
+    <div class="par-cols" id="parCols">
+      <div class="pcol" data-speed="-.18"></div><div class="pcol" data-speed=".22"></div><div class="pcol" data-speed="-.12"></div>
+      <div class="par-center"><div><b id="parN">–</b><small id="parS">internships in Dublin right now</small><a class="btn" href="#board">Browse them</a></div></div>
+    </div>
+  </section>
 
   <section class="dep">
     <div class="wrap">
@@ -605,6 +805,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <!-- SCHOLARSHIPS -->
 <section id="v-scholarships" class="sec wrap" hidden>
+  <div class="zm" id="zmZone" aria-hidden="true"><div class="zm-pin">
+    <div class="zm-before" id="zmBefore"><h2>Funding for your <em>degree.</em></h2></div>
+    <div class="zm-frame" id="zmFrame"><div class="ph" id="zmPh"></div></div>
+    <div class="zm-over" id="zmOver"><div><h2>Study now, <em>worry less.</em></h2><p id="zmTxt">Scholarships, grants and bursaries in Ireland and Spain, checked every morning.</p></div></div>
+  </div></div>
   <div class="sh"><div><div class="eyebrow">Funding</div><h2>Money for <em>uni.</em></h2></div><p>Scholarships, grants and bursaries in Ireland and Spain. Closed rounds show when the next one is expected.</p></div>
   <div class="ctabs">
     <button class="card ctab" data-country="IE" type="button"><span class="flag"><i style="background:#169b62"></i><i style="background:#fff"></i><i style="background:#ff883e"></i></span><span><b>Ireland</b><small>Trinity, national &amp; industry awards</small></span><span class="big" id="n-IE">–</span></button>
@@ -623,6 +828,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <div class="sh" style="margin:0"><div><div class="eyebrow">Hackathons</div><h2>Every hackathon <em>in Ireland.</em></h2><p style="margin-top:10px">University events, company hack days, community AI builds and EU challenges. Confirmed dates first, then recurring events with their expected month.</p></div></div>
     <div class="card nextup" id="nextUp"></div>
   </div>
+  <div class="stk" id="hkStack"></div>
   <div class="chiprow" id="hkFilters"></div>
   <div id="hkBody"></div>
   <p class="note2">Know one that's missing? Society Instagrams announce late, so send it in and it'll be added.</p>
@@ -645,7 +851,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <div class="card credit"><div><small>Designed by</small><b>Inés Benito Massa</b><small>Computer Science &amp; Business, Trinity College Dublin · built with AI</small></div><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn sun" href="https://www.linkedin.com/in/in%C3%A9s-benito-massa-00390040a" target="_blank" rel="noopener">Connect on LinkedIn</a><a class="btn" href="https://myportfolio-bice-theta-71.vercel.app" target="_blank" rel="noopener">Portfolio</a></div></div>
 </section>
 
-<footer><div class="wrap"><span><b style="color:var(--ink)">InternDub</b> · Listings come from public job boards and career pages and refresh daily. Confirm details on the employer's page before applying.</span><span id="foot-upd"></span></div></footer>
+<footer class="site-foot">
+  <div class="wrap f-top">
+    <div class="f-brand"><a class="brand" href="#explore"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#3d4ef5"/><path d="M16 5.2a5.3 5.3 0 0 1 5.3 5.3c0 3.7-5.3 8.3-5.3 8.3s-5.3-4.6-5.3-8.3A5.3 5.3 0 0 1 16 5.2z" fill="#d8f064"/><circle cx="16" cy="10.5" r="1.9" fill="#3d4ef5"/><rect x="13.7" y="20.6" width="4.6" height="6.6" rx="2.3" fill="#fff"/></svg><span class="wm">intern<b>dub</b></span></a><p>Every internship, scholarship and hackathon in Dublin, in one feed. Updated every morning.</p><span id="foot-upd"></span></div>
+    <div class="f-col"><h4>Explore</h4><a href="#explore">Internships</a><a href="#insights">Insights</a><a href="#scholarships">Scholarships</a><a href="#hackathons">Hackathons</a></div>
+    <div class="f-col"><h4>Tools</h4><a href="#swipe">This or that</a><a href="#tracker">My tracker</a><a href="#about">How it works</a></div>
+    <div class="f-col"><h4>Made by</h4><a href="https://www.linkedin.com/in/in%C3%A9s-benito-massa-00390040a" target="_blank" rel="noopener">LinkedIn</a><a href="https://myportfolio-bice-theta-71.vercel.app" target="_blank" rel="noopener">Portfolio</a></div>
+  </div>
+  <div class="wrap f-legal"><span>© 2026 InternDub · Designed by Inés Benito Massa · built with AI</span><span>Listings come from public job boards and career pages. InternDub isn't affiliated with the companies listed. Always confirm details on the employer's site before applying.</span></div>
+</footer>
 
 <div class="cmpbar" id="cmpbar" hidden><svg class="i"><use href="#i-cmp"/></svg><span id="cmpN">0 selected</span><span class="chips" id="cmpChips"></span><button class="btn sm sun" id="cmpGo" type="button">Compare</button><button class="btn sm ghost" id="cmpClear" type="button" style="color:#aab3d1">Clear</button></div>
 <div class="modal-bg" id="cmpModal" hidden><div class="modal" role="dialog" aria-label="Compare internships"><div class="modal-h"><h3>Compare internships</h3><button class="x" id="cmpClose" type="button" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div><div style="overflow-x:auto"><table class="cmp-t" id="cmpTable"></table></div></div></div>
@@ -921,7 +1135,7 @@ function route(){
   const h=(location.hash||"#explore").slice(1);
   view=h==="board"?"explore":VIEWS.includes(h)?h:"explore";
   VIEWS.forEach(v=>$("#v-"+v).hidden=v!==view);
-  document.querySelectorAll(".links a").forEach(a=>a.classList.toggle("on",a.dataset.view===view));
+  document.querySelectorAll(".links a,.mnav a").forEach(a=>a.classList.toggle("on",a.dataset.view===view));
   refresh();
   if(h==="board")$("#board").scrollIntoView();else scrollTo(0,0);
 }
@@ -986,14 +1200,47 @@ function flapRail(){const sig=$("#rail").textContent;if(sig===railSig)return;rai
 const counted=new WeakMap();
 function countTo(el,n){if(RM||isNaN(n)){el.textContent=n;return}const from=counted.has(el)?counted.get(el):0;counted.set(el,n);if(from===n){el.textContent=n;return}const t0=performance.now(),d=700;
   const st=t=>{const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);el.textContent=Math.round(from+(n-from)*e);if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)}
-function renderTicker(){const live=DATA.filter(l=>status(l).k!=="closed"),c={},nw={};live.forEach(l=>{c[l.company]=(c[l.company]||0)+1;if(isNew(l))nw[l.company]=(nw[l.company]||0)+1});
-  const items=[`<span><b>DUB-INTERN</b> ${live.length} <span class="up">▲ ${DATA.filter(isNew).length}</span></span>`,`<span><b>CLOSING-14D</b> ${DATA.filter(l=>status(l).k==="soon").length}</span>`].concat(Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,22).map(([k,v])=>`<span><b>${esc(k.replace(/\(.*?\)/g,"").trim().toUpperCase())}</b> ${v}${nw[k]?` <span class="up">▲ +${nw[k]}</span>`:" ●"}</span>`)).join("");
+function renderTicker(){const c={};DATA.filter(l=>status(l).k!=="closed").forEach(l=>{const k=l.company.replace(/\(.*?\)/g,"").trim();c[k]=(c[k]||0)+1});
+  const items=Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,28).map(([k])=>`<span>${esc(k)}</span>`).join("");
   $("#tickTrack").innerHTML=items+items}
+let pvI=0,pvT=null;
+function renderPreview(){
+  const live=DATA.filter(l=>status(l).k!=="closed");
+  const rows=live.slice().sort((a,b)=>(b.posted||"").localeCompare(a.posted||"")).slice(0,12);
+  if(!rows.length)return;
+  $("#ctaN").textContent="Browse "+live.length+" roles";$("#parN").textContent=live.length;$("#parS").textContent="internships in Dublin right now, from "+new Set(live.map(l=>l.company)).size+" companies";setTimeout(fxDraw,30);
+  const wk=[0,0,0,0,0,0,0,0];live.forEach(l=>{const d=Math.floor((TODAY-new Date(l.posted))/DAY/7);if(d>=0&&d<8)wk[7-d]++});const mx=Math.max(1,...wk);
+  $("#pvSpark").innerHTML=wk.map(v=>`<i style="height:${12+88*v/mx}%"></i>`).join("");
+  const nx=live.map(l=>({l,s:status(l)})).filter(x=>x.s.when&&x.s.when>=TODAY&&x.s.k!=="soonopen").sort((a,b)=>a.s.when-b.s.when)[0];
+  if(nx){$("#pvNext").textContent=nx.l.company;$("#pvNextD").textContent=nx.l.title.slice(0,38)+" · "+fmt(nx.s.when)}
+  const show=()=>{const r=[0,1,2,3].map(k=>rows[(pvI+k)%rows.length]);
+    $("#pvList").innerHTML=r.map((l,k)=>`<div class="pv-row ${k===0?"hot":""}"><span class="av" style="background:${avc(l.company)}">${esc(ini(l.company))}</span><span class="pv-t"><b>${esc(l.title)}</b><small>${esc(l.company)} · ${esc(l.type)}</small></span><span class="pv-tag">${k===0?(isNew(l)?"● New this week":esc(status(l).label)):esc(l.field)}</span></div>`).join("")};
+  show();clearInterval(pvT);if(!RM)pvT=setInterval(()=>{pvI++;show()},3200)}
 const CMDS=["interndub fetch --all-sources","interndub match --year 2","interndub sort --deadline asc","interndub track --stage applied","interndub hackathons --city dublin"];
 (function typer(){const el=$("#typed");if(!el)return;if(RM){el.textContent=" "+CMDS[0];return}let i=0,j=0,del=false;
   const tick=()=>{const c=CMDS[i];if(!del){j++;el.textContent=" "+c.slice(0,j);if(j===c.length){del=true;return setTimeout(tick,1600)}}else{j--;el.textContent=" "+c.slice(0,j);if(j===0){del=false;i=(i+1)%CMDS.length}}setTimeout(tick,del?28:55+Math.random()*60)};
   setTimeout(tick,900)})();
 
+
+
+/* scroll effects */
+const UP=id=>`https://images.unsplash.com/photo-${id}?w=900&q=75&auto=format&fit=crop`;
+const PHOTOS=[["1605969353711-234dea348ce1","Temple Bar"],["1522071820081-009f0129c71c","Teams at work"],["1646435517735-076ec89e610d","Trinity Long Room"],["1772620461831-7c14a2a1f50e","The Liffey"],["1531973576160-7125cd663d86","Open office"],["1663942465101-18af0f5e7760","Trinity College"],["1602797882193-51cb0e037534","Docklands at night"],["1560264280-88b68371db39","Product teams"],["1788108621597-1b88834d2adb","Liffey bridges"],["1551434678-e076c223a692","Engineering"],["1696163047074-1023c798329e","Campus"],["1586724229931-cd4cd3b50ddc","Dublin from above"],["1600880292203-757bb62b4baf","Finance"],["1634499282463-274002e296a9","City centre"],["1542744173-8e7e53415bb0","Workshops"]];
+const HKPH=["1522071820081-009f0129c71c","1504384308090-c894fdcc538d","1531973576160-7125cd663d86","1542744173-8e7e53415bb0"];
+(function(){const cols=[...document.querySelectorAll("#parCols .pcol")];PHOTOS.forEach((p,i)=>cols[i%3].insertAdjacentHTML("beforeend",`<div class="pc"><div class="ph" style="background-image:url('${UP(p[0])}')"></div><span>${p[1]}</span></div>`));
+  $("#zmPh").style.backgroundImage=`url('${UP("1646435517735-076ec89e610d").replace("w=900","w=1800")}')`})();
+function renderHkStack(){
+  const up=(HK||[]).filter(h=>{const k=hkState(h).k;return k==="soon"||k==="live"}).sort((a,b)=>parse(a.start)-parse(b.start)).slice(0,4);
+  $("#hkStack").innerHTML=up.map((h,i)=>{const s=parse(h.start),st=hkState(h);return `<article class="sc2"><div class="ph" style="background-image:url('${UP(HKPH[i%HKPH.length])}')"></div><div class="tx"><div><small>${esc(h.organiser||"")}</small><h3>${esc(h.name)}</h3><p>${esc([h.city,h.venue,h.format].filter(Boolean).join(" · "))}</p></div><div class="row"><div class="when">${esc(fmt(s))}<i>${esc(st.label)}${h.prize?" · "+esc(h.prize):""}</i></div>${h.url?`<a class="btn" href="${esc(h.url)}" target="_blank" rel="noopener">Details</a>`:""}</div></div></article>`}).join("")}
+function fxDraw(){
+  const vh=innerHeight,RMx=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const pc=$("#parCols");if(pc&&pc.offsetParent){const ap=vh-pc.getBoundingClientRect().top;pc.querySelectorAll(".pcol").forEach(c=>c.style.transform=`translateY(${(RMx?0:ap*parseFloat(c.dataset.speed)).toFixed(1)}px)`)}
+  const cards=[...document.querySelectorAll("#hkStack .sc2")];cards.forEach((c,i)=>{const nx=cards[i+1];if(!nx||RMx||!c.offsetParent){c.style.transform="";c.style.filter="";return}const t=Math.min(1,Math.max(0,1-(nx.getBoundingClientRect().top-84)/vh));c.style.transform=`scale(${1-t*.08})`;c.style.filter=`brightness(${1-t*.45})`});
+  const z=$("#zmZone");if(z&&z.offsetParent){const zr=z.getBoundingClientRect(),p=RMx?1:Math.min(1,Math.max(0,-zr.top/(zr.height-vh+64)));const e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;
+    const W=innerWidth,H=vh-64,w0=Math.min(420,W*.7),h0=Math.min(290,vh*.38),f=$("#zmFrame");f.style.width=(w0+(W-w0)*e)+"px";f.style.height=(h0+(H-h0)*e)+"px";f.style.borderRadius=(28*(1-e))+"px";$("#zmPh").style.transform=`scale(${1.12-.12*e})`;
+    const b=Math.min(1,p*3);$("#zmBefore").style.opacity=1-b;$("#zmBefore").style.transform=`translateY(${-40*b}px)`;const o=Math.min(1,Math.max(0,(p-.55)*3));$("#zmOver").style.opacity=o;$("#zmOver").style.transform=`translateY(${20*(1-o)}px)`}
+}
+let fxT=false;addEventListener("scroll",()=>{if(!fxT){fxT=true;requestAnimationFrame(()=>{fxDraw();fxT=false})}},{passive:true});addEventListener("resize",fxDraw);addEventListener("hashchange",()=>setTimeout(fxDraw,50));
 
 /* scholarships */
 let SCH=[];
@@ -1075,6 +1322,7 @@ function hkCard(h){
    <div class="hk-side"><span class="tag ${cls}">${esc(s.label)}</span><a class="btn sm ${s.k==="past"?"":"pri"}" href="${esc(h.url)}" target="_blank" rel="noopener">${s.k==="past"?"Event page":"Details & sign-up"}</a>${gc}<a class="src" href="${esc(h.sourceUrl)}" target="_blank" rel="noopener">via ${esc(h.source)}</a></div></article>`;
 }
 function renderHack(){
+  renderHkStack();setTimeout(fxDraw,30);
   const cities=[...new Set(HK.flatMap(h=>h.city.split(" + ")))].sort();
   $("#hkFilters").innerHTML=`<button class="qchip ${hst.city?"":"on"}" data-hcity="" type="button">All of Ireland</button>`+cities.map(c=>`<button class="qchip ${hst.city===c?"on":""}" data-hcity="${esc(c)}" type="button">${esc(c)}</button>`).join("")
    +`<span style="width:1px;background:var(--line2);margin:0 4px"></span><button class="qchip ${hst.aud===""?"on":""}" data-haud="" type="button">Anyone</button><button class="qchip ${hst.aud==="uni"?"on":""}" data-haud="uni" type="button">Uni students can join</button><button class="qchip ${hst.aud==="open"?"on":""}" data-haud="open" type="button">Open to everyone</button>`
@@ -1108,9 +1356,9 @@ $("#year").value=st.year;
 fetch("listings.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   DATA=d.listings||[];const u=d.updated?new Date(d.updated):null;
   const comps=new Set(DATA.map(l=>l.company)).size;
-  $("#syncTxt").textContent="checked every morning · last "+(u?u.toLocaleString("en-IE",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):"today");
+  $("#syncTxt").textContent="Updated "+(u?u.toLocaleString("en-IE",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):"today");renderPreview();
   $("#trustN").textContent=DATA.length+" roles from "+comps+" companies, refreshed every morning. Free for students.";$("#clock").textContent=new Date().toLocaleTimeString("en-IE",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Dublin"})+" IST";
-  $("#foot-upd").textContent="Last update "+(u?fmtY(u):"–");
+  $("#foot-upd").textContent="Last updated "+(u?fmtY(u):"–");
   route();
 }).catch(err=>{$("#syncTxt").textContent="Couldn't load listings";$("#list").innerHTML='<div class="empty"><b>The board didn\'t load</b>Refresh the page to try again.</div>'});
 fetch("scholarships.json",{cache:"no-store"}).then(r=>r.ok?r.json():{scholarships:[]}).then(d=>{SCH=d.scholarships||[];if(view==="scholarships")renderSch()}).catch(()=>{});
