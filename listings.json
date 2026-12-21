@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T06:46:49Z",
- "count": 207,
+ "updated": "2026-12-21T06:49:03Z",
+ "count": 208,
  "listings": [
   {
    "id": "L001",
@@ -419,7 +419,7 @@
    "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/?location=Dublin%2C%20Ireland&employment_type=INTERN",
    "contact": "Careers / early-careers team via the apply page",
    "pay": null,
-   "notes": "One of the few big-company roles that can start in May. Some versions need a second language. Closes tomorrow, Fri 20 Nov 2026.",
+   "notes": "One of the few big-company roles that can start in May. Some versions need a second language. Stated closing date was 20 Nov 2026; The Inroad still showed it on 20 Dec, so check Google Careers before ruling it out.",
    "status": "active"
   },
   {
@@ -1718,28 +1718,8 @@
    "sourceUrl": "https://gradireland.com/jobs/ireland-summer-internship-2027-248223",
    "applyUrl": "https://gradireland.com/organisations/addleshaw-goddard",
    "contact": "Careers / early-careers team via the apply page",
-   "pay": "£500 (as listed on gradireland; period not stated)",
-   "notes": "Opens 1 Dec 2026, deadline 12pm 2 Feb 2027. First/second years can apply for its Insight Days instead. Update 19 Dec 2026: gradireland lists it as a 4-week vacation scheme open to law and non-law students/graduates and career changers; closes 2 Feb 2027 at 12pm.",
-   "status": "active"
-  },
-  {
-   "id": "L088",
-   "title": "Summer Internship Programme 2027 (Law)",
-   "company": "Mason Hayes & Curran",
-   "field": "Legal",
-   "type": "Summer",
-   "area": "Dublin City",
-   "duration": "Summer 2027",
-   "eligibility": "min2",
-   "deadline": "2026-10-21",
-   "opens": null,
-   "posted": "2026-09-08",
-   "source": "gradireland",
-   "sourceUrl": "https://gradireland.com/internships",
-   "applyUrl": "https://gradireland.com/jobs/summer-internship-programme-2027-244295",
-   "contact": "Careers / early-careers team via the apply page",
-   "pay": null,
-   "notes": "Open to anyone who has completed at least two years of any degree.",
+   "pay": "£500 on gradireland, €500 on targetjobs (period not stated)",
+   "notes": "Opens 1 Dec 2026, deadline 12pm 2 Feb 2027. First/second years can apply for its Virtual Insight Day instead (L210). Update 19 Dec 2026: gradireland lists it as a 4-week vacation scheme open to law and non-law students/graduates and career changers; closes 2 Feb 2027 at 12pm.",
    "status": "active"
   },
   {
@@ -1877,7 +1857,7 @@
    "source": "McCann FitzGerald graduates",
    "sourceUrl": "https://mccannfitzgerald.com/graduates/summer-internship",
    "applyUrl": "https://mccannfitzgerald.com/graduates/summer-internship",
-   "contact": "Careers / early-careers team via the apply page",
+   "contact": "Alkris Jane Bontoyan, Graduate Recruiter – AlkrisJane.Bontoyan@mccannfitzgerald.com",
    "pay": "Paid (amount not published)",
    "notes": "Second-year students and above, non-law students welcome. Applications open December 2026 and close February 2027 (exact dates not yet published); interviews Feb, offers March 2027.",
    "status": "active"
@@ -1891,7 +1871,7 @@
    "area": "Dublin City",
    "duration": "4 weeks (June or July)",
    "eligibility": "any",
-   "deadline": null,
+   "deadline": "2027-02-05",
    "opens": null,
    "posted": "2026-11-17",
    "source": "A&L Goodbody careers",
@@ -1899,7 +1879,7 @@
    "applyUrl": "https://www.algoodbody.com/careers/trainees-interns/dublin-programmes/summer-internship-programme",
    "contact": "Careers / early-careers team via the apply page",
    "pay": "Paid (amount not published)",
-   "notes": "All disciplines; must have completed at least one year of study (graduates/postgrads also welcome). Applications open December 2026; closing date not yet published.",
+   "notes": "Applications now open; close midnight Fri 5 Feb 2027 (firm site and gradireland, Dec 2026). Any degree discipline; must have completed at least one year of study, so 2nd-years qualify (graduates/postgrads also welcome). One June and one July session.",
    "status": "active"
   },
   {
@@ -1919,8 +1899,8 @@
    "applyUrl": "https://www.algoodbody.com/careers/trainee-solicitor-programme/position/744000159209349",
    "contact": "Careers / early-careers team via the apply page",
    "pay": null,
-   "notes": "Specifically for first- and second-year undergraduates with an interest in business/law, any discipline. Exact January date and deadline not stated, apply early via the short form.",
-   "status": "active"
+   "notes": "Specifically for first- and second-year undergraduates with an interest in business/law, any discipline. Exact January date and deadline not stated, apply early via the short form. Checked 21 Dec 2026: the firm's key-dates page says January applications are closed. Applications for the May 2027 LawStart day open in March 2027.",
+   "status": "removed"
   },
   {
    "id": "L098",
@@ -4140,6 +4120,46 @@
    "contact": "Careers / early-careers team via the apply page",
    "pay": null,
    "notes": "New actuarial-tax stream of PwC's 2027 summer internship, listed as opening 18 Dec 2026 on The Inroad's Ireland tracker. Deadline for this stream not stated; PwC's main 2027 summer programme (L065) closes 29 Jan 2027.",
+   "status": "active"
+  },
+  {
+   "id": "L209",
+   "title": "Summer Internship Programme 2027 (Law)",
+   "company": "Philip Lee",
+   "field": "Legal",
+   "type": "Summer",
+   "area": "Dublin City",
+   "duration": "10 weeks · starts last Monday of May (31 May 2027)",
+   "eligibility": "final",
+   "deadline": "2027-01-29",
+   "opens": null,
+   "posted": "2026-12-21",
+   "source": "Philip Lee careers",
+   "sourceUrl": "https://www.philiplee.ie/careers/",
+   "applyUrl": "https://www.philiplee.ie/careers/",
+   "contact": "careers@philiplee.ie",
+   "pay": null,
+   "notes": "For final-year students and graduates. Ten weeks in one department. Download the application form from the careers page and email it by Fri 29 Jan 2027. Start date worked out from the booklet (\"last Monday in May\"); confirm with the firm. Pay not stated on the pages checked.",
+   "status": "active"
+  },
+  {
+   "id": "L210",
+   "title": "2027 Virtual Insight Day (1st & 2nd years, any degree)",
+   "company": "Addleshaw Goddard",
+   "field": "Legal",
+   "type": "Insight / Spring week",
+   "area": "Online (Dublin office included)",
+   "duration": "One afternoon: 24 March 2027, 3–6pm, online",
+   "eligibility": "any",
+   "deadline": "2027-01-29",
+   "opens": null,
+   "posted": "2026-12-21",
+   "source": "Addleshaw Goddard careers",
+   "sourceUrl": "https://joinus.addleshawgoddard.com/jobs/2027-virtual-insight-day-london-england-united-kingdom-dublin-county-dublin-ireland-edinburgh-scotland-glasgow-leeds-manchester",
+   "applyUrl": "https://joinus.addleshawgoddard.com/jobs/2027-virtual-insight-day-london-england-united-kingdom-dublin-county-dublin-ireland-edinburgh-scotland-glasgow-leeds-manchester",
+   "contact": "Careers / early-careers team via the apply page",
+   "pay": null,
+   "notes": "For Ireland: first- or second-year students in any degree discipline interested in a training contract. Held on Microsoft Teams. Closes 12pm on 29 Jan 2027.",
    "status": "active"
   }
  ]

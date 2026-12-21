@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:46:49Z",
+ "updated": "2026-12-21T06:49:03Z",
  "count": 39,
  "hackathons": [
   {
@@ -95,7 +95,7 @@
    "url": "https://www.hackireland.com/",
    "source": "Hack Ireland",
    "sourceUrl": "https://www.tcd.ie/scss/news/2026/hackeurope-2026/",
-   "notes": "Ireland's premier student hackathon, 30 hours, teams of 4. 2027 dates and cities not announced yet (HackEurope site, Nov 2026). 2026 edition ran in February across Dublin, Paris and Stockholm with a €250k prize pot. Checked 22 Nov 2026: hackireland.com says applications not open yet; venue Dogpatch Labs, 150 spots, teams of 4, 16+.",
+   "notes": "Ireland's premier student hackathon, 30 hours, teams of 4. 2027 dates and cities not announced yet (HackEurope site, Nov 2026). 2026 edition ran in February across Dublin, Paris and Stockholm with a €250k prize pot. Checked 22 Nov 2026: hackireland.com says applications not open yet; venue Dogpatch Labs, 150 spots, teams of 4, 16+. Checked 21 Dec 2026: both sites still show no 2027 dates and applications are not open.",
    "status": "active",
    "posted": "2026-11-16"
   },
@@ -820,7 +820,7 @@
    "url": "https://ucd-hackathon.github.io/",
    "source": "UCD Smurfit hackathon site",
    "sourceUrl": "https://ucd-hackathon.github.io/",
-   "notes": "Inaugural edition. Registration opens 6 Jan 2027, recorded talks from late Jan, online challenge starts 1 Feb; finalists present to industry judges on Mon 1 Mar 2027 (4–6 pm). Build and submit an AI agent for a business task. Prizes not announced. Open only to the UCD Smurfit community.",
+   "notes": "Inaugural edition. Registration is now open (UCD email needed). Recorded talks from late Jan, online challenge starts 1 Feb; finalists present to industry judges on Mon 1 Mar 2027 (4–6 pm). Build and submit an AI agent for a business task. Prizes not announced. Open only to the UCD Smurfit community.",
    "status": "active",
    "posted": "2026-12-11"
   },
