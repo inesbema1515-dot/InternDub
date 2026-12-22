@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T06:49:03Z",
- "count": 39,
+ "updated": "2026-12-22T06:50:17Z",
+ "count": 41,
  "hackathons": [
   {
    "id": "H001",
@@ -952,6 +952,56 @@
    "notes": "One-day hackathon (08:30 coffee, 09:00 kick-off, winners 15:45): teams of three build with Grok Bot and pitch to judges. Solo attendees matched into teams on the day. Bring laptop and charger; food provided.",
    "status": "active",
    "posted": "2026-12-18"
+  },
+  {
+   "id": "H041",
+   "name": "Give(a)Go AI Filmmaking Hackathon",
+   "organiser": "Give(a)Go",
+   "start": null,
+   "end": null,
+   "expected": "Apr 2027",
+   "city": "Dublin",
+   "venue": "Dogpatch Labs (hack) + Savoy Cinema, O'Connell St (premiere) in 2026",
+   "format": "In-person",
+   "audience": "Creatives and builders",
+   "tags": [
+    "AI",
+    "Film",
+    "Creative"
+   ],
+   "prize": null,
+   "regDeadline": null,
+   "url": "https://luma.com/jdnkb9k7",
+   "source": "Luma",
+   "sourceUrl": "https://luma.com/jdnkb9k7",
+   "notes": "24-hour hackathon where teams write, generate, shoot, score and finish a short AI film, followed by a cinema premiere and awards (five categories; no prize amounts listed). The 2026 edition (v2) ran 18–19 April 2026. A 2027 edition has not been announced — the month shown is an estimate; follow Give(a)Go on Luma.",
+   "status": "active",
+   "posted": "2026-12-22"
+  },
+  {
+   "id": "H042",
+   "name": "QUB Synth Hackathon",
+   "organiser": "Queen's University Belfast (School of Arts, English & Languages / SARC) with Noise Guaranteed",
+   "start": null,
+   "end": null,
+   "expected": "Feb 2027",
+   "city": "Belfast",
+   "venue": "SARC, 4 Cloreen Park, QUB, Belfast",
+   "format": "In-person",
+   "audience": "Everyone (no experience needed)",
+   "tags": [
+    "Hardware",
+    "Music tech",
+    "free"
+   ],
+   "prize": null,
+   "regDeadline": null,
+   "url": "https://www.qub.ac.uk/schools/ael/events/SynthHackathon2026.html",
+   "source": "QUB events",
+   "sourceUrl": "https://www.qub.ac.uk/schools/ael/events/SynthHackathon2026.html",
+   "notes": "Two-day hands-on build of electronic musical instruments and experiences (09:30–17:00 each day), materials provided, free but booking required. The 2026 edition ran 14–15 Feb 2026; a 2027 edition has not been announced — the month shown is an estimate.",
+   "status": "active",
+   "posted": "2026-12-22"
   }
  ]
 }
