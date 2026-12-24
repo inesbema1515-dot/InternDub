@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T06:47:28Z",
-  "count": 209,
+  "updated": "2026-12-24T06:48:52Z",
+  "count": 210,
   "listings": [
     {
       "id": "L001",
@@ -4180,6 +4180,26 @@
       "contact": "Careers / early-careers team via the apply page",
       "pay": null,
       "notes": "For students doing the required work placement of a Bachelor's in Quantity Surveying & Construction Economics. Deadline, duration and pay not stated; posting date not shown, so check it is still open.",
+      "status": "active"
+    },
+    {
+      "id": "L212",
+      "title": "2027 Applied AI Engineer Intern, Dublin",
+      "company": "Millennium",
+      "field": "Data & AI",
+      "type": "Summer",
+      "area": "Dublin",
+      "duration": "Not stated",
+      "eligibility": "unknown",
+      "deadline": null,
+      "opens": null,
+      "posted": "2026-12-24",
+      "source": "Millennium campus careers",
+      "sourceUrl": "https://campusjobs.mlp.com/careers/job/755957819151-2027-applied-ai-engineer-intern-dublin-dublin-ireland?domain=mlp.com",
+      "applyUrl": "https://campusjobs.mlp.com/careers/job/755957819151-2027-applied-ai-engineer-intern-dublin-dublin-ireland?domain=mlp.com",
+      "contact": "Careers / early-careers team via the apply page",
+      "pay": null,
+      "notes": "Onsite in Dublin, Trading department (Job ID REQ-30276). The posting has no description, so duration, eligibility, deadline and pay are not stated; check the apply page. Listed as 'Summer' based on the 2027 intern title only.",
       "status": "active"
     }
   ]

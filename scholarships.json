@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T06:47:28Z",
-  "count": 54,
+  "updated": "2026-12-24T06:48:52Z",
+  "count": 55,
   "scholarships": [
     {
       "id": "S001",
@@ -1081,6 +1081,26 @@
       "notes": "137 becas para cursos de preparación (MIR, FIR, EIR, PIR…) y posgrados de Veterinaria o Fisioterapia. Plazo: 13 nov 2026–17 feb 2027. Se adjudican por sorteo el 19 feb 2027. Hay que estar matriculado en un curso elegible.",
       "status": "active",
       "posted": "2026-12-21"
+    },
+    {
+      "id": "S055",
+      "country": "IE",
+      "name": "Trinity EMPOWER PhD Government of Ireland Scholarships 2027",
+      "provider": "Trinity College Dublin (funded by Research Ireland – Empower)",
+      "level": "Postgraduate",
+      "category": "Research",
+      "amount": "€25,000/year stipend + fees up to €5,750/year + €3,000/year research costs; up to 4 years",
+      "who": "Applicants starting a full-time PhD at Trinity on 1 Sep 2027 (or first registered 1 Sep 2026–31 Aug 2027) with a First or 2.1 by 30 Jun 2027, and an eligible Trinity Principal Supervisor",
+      "deadline": "2027-01-29",
+      "opens": null,
+      "nextRound": "Dec 2027",
+      "abroadOK": "na",
+      "applyUrl": "https://www.tcd.ie/graduatestudies/awards/empower/",
+      "source": "Trinity Graduate Studies",
+      "sourceUrl": "https://www.tcd.ie/media/tcd/graduate-studies/pdfs/TCD-EMPOWER-PhD-Government-of-Ireland-Scholarships-2027-Call-final-151226.pdf",
+      "notes": "Call opened 14 Dec 2026; closes 12:00 Irish time, 29 Jan 2027. Agree a project with a Trinity supervisor first, then email the completed form as a PDF to pgrenewal@tcd.ie (English, no CVs/attachments). Outcomes April 2027; admission application by 4 May 2027. Number of awards not stated. This is Trinity's own Empower round (see S016).",
+      "status": "active",
+      "posted": "2026-12-24"
     }
   ]
 }
