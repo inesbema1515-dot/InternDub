@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T06:48:52Z",
-  "count": 210,
+  "updated": "2026-12-25T06:50:30Z",
+  "count": 212,
   "listings": [
     {
       "id": "L001",
@@ -4200,6 +4200,46 @@
       "contact": "Careers / early-careers team via the apply page",
       "pay": null,
       "notes": "Onsite in Dublin, Trading department (Job ID REQ-30276). The posting has no description, so duration, eligibility, deadline and pay are not stated; check the apply page. Listed as 'Summer' based on the 2027 intern title only.",
+      "status": "active"
+    },
+    {
+      "id": "L213",
+      "title": "Summer Internship Programme 2027 (SI2027) – Audit, Tax & Consulting",
+      "company": "RSM Ireland",
+      "field": "Consulting & Audit",
+      "type": "Summer",
+      "area": "Dublin",
+      "duration": "Early June – end of August 2027",
+      "eligibility": "unknown",
+      "deadline": null,
+      "opens": null,
+      "posted": "2026-12-25",
+      "source": "IrishJobs.ie / RSM Ireland",
+      "sourceUrl": "https://www.rsm.global/ireland/node/809",
+      "applyUrl": "https://www.rsm.global/ireland/apply-rsm-summer-internship-programme",
+      "contact": "Careers / early-careers team via the apply page",
+      "pay": null,
+      "notes": "Listed on IrishJobs.ie (Dublin) around 23 Dec 2026 as 'Summer Internship Opportunities (SI2027)'. RSM's page lists Audit, Tax and Consulting streams; Consulting covers restructuring, corporate finance, finance function support, transformation/HR, forensic, risk & governance, aviation, and AI/digital/data trust. Deadline, pay and year-of-study requirement are not published.",
+      "status": "active"
+    },
+    {
+      "id": "L214",
+      "title": "Design Intern",
+      "company": "Dunnes Stores",
+      "field": "Design",
+      "type": "Ongoing",
+      "area": "Dublin",
+      "duration": "Not stated",
+      "eligibility": "unknown",
+      "deadline": null,
+      "opens": null,
+      "posted": "2026-12-25",
+      "source": "IrishJobs.ie",
+      "sourceUrl": "https://www.irishjobs.ie/job/design-intern/dunnes-stores-job108460586",
+      "applyUrl": "https://www.irishjobs.ie/job/design-intern/dunnes-stores-job108460586",
+      "contact": "Careers / early-careers team via the apply page",
+      "pay": null,
+      "notes": "Seen on IrishJobs.ie's Dublin internship list (posted about a week before 25 Dec 2026). The full listing could not be opened, so duration, eligibility and deadline are unconfirmed — check the listing. Earlier Dunnes design internships asked for design graduates with Photoshop/Illustrator/InDesign skills.",
       "status": "active"
     }
   ]

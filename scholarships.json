@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T06:48:52Z",
-  "count": 55,
+  "updated": "2026-12-25T06:50:30Z",
+  "count": 56,
   "scholarships": [
     {
       "id": "S001",
@@ -1101,6 +1101,26 @@
       "notes": "Call opened 14 Dec 2026; closes 12:00 Irish time, 29 Jan 2027. Agree a project with a Trinity supervisor first, then email the completed form as a PDF to pgrenewal@tcd.ie (English, no CVs/attachments). Outcomes April 2027; admission application by 4 May 2027. Number of awards not stated. This is Trinity's own Empower round (see S016).",
       "status": "active",
       "posted": "2026-12-24"
+    },
+    {
+      "id": "S056",
+      "country": "IE",
+      "name": "Trinity Research Doctorate Award (TRDA) – PI-based call 2027-28",
+      "provider": "Trinity College Dublin (Graduate Studies)",
+      "level": "Postgraduate",
+      "category": "Research",
+      "amount": "Tuition fees (EU or non-EU) for 4 years + €25,000/year stipend; research/travel costs not covered",
+      "who": "Prospective first-time full-time PhD students, applied for by a Trinity supervisor: Category 1 (early-career PI appointed 2021/22 or later) or Category 2 (joint student–PI application)",
+      "deadline": "2027-01-25",
+      "opens": null,
+      "nextRound": "Nov 2027",
+      "abroadOK": "na",
+      "applyUrl": "https://www.tcd.ie/graduatestudies/awards/trda-pi/",
+      "source": "Trinity Graduate Studies",
+      "sourceUrl": "https://www.tcd.ie/graduatestudies/awards/trda-pi/",
+      "notes": "12 awards (up to six per category). Opened 4 Nov 2026; closes 12 noon, Mon 25 Jan 2027 — no late applications. Completed category form goes to pgrenewal@tcd.ie (Category 2 submitted by the supervisor). Students need to find a Trinity supervisor first.",
+      "status": "active",
+      "posted": "2026-12-25"
     }
   ]
 }

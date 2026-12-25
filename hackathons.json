@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T06:48:52Z",
-  "count": 42,
+  "updated": "2026-12-25T06:50:30Z",
+  "count": 43,
   "hackathons": [
     {
       "id": "H001",
@@ -1028,6 +1028,31 @@
       "notes": "Not a coding hackathon: a one-day venture-capital investment competition where student teams act as VCs — startups pitch in the morning, then due diligence, partner meetings and written deliverables, ending with awards. Startups announced 25 Feb 2027. Team registration via vcic.org/students/registration; registration deadline and prizes not published on the event page.",
       "status": "active",
       "posted": "2026-12-23"
+    },
+    {
+      "id": "H044",
+      "name": "TechIreland National AI Challenge",
+      "organiser": "TechIreland (supported by Enterprise Ireland and the EDIH network)",
+      "start": null,
+      "end": null,
+      "expected": "Sep 2027",
+      "city": "Galway",
+      "venue": "Remote build + regional presentations; final at TechIreland National AI Meet (2026: The Galmont Hotel, Galway)",
+      "format": "Hybrid",
+      "audience": "Developers, founders, students, technologists and AI enthusiasts from Ireland and Northern Ireland",
+      "tags": [
+        "AI",
+        "Challenge",
+        "Startups"
+      ],
+      "prize": null,
+      "regDeadline": null,
+      "url": "https://www.techireland.org/",
+      "source": "ThinkBusiness",
+      "sourceUrl": "https://www.thinkbusiness.ie/articles/techireland-national-ai-challenge-2026-galway/",
+      "notes": "Annual (3rd edition in 2026): two weeks of remote development, regional presentations (14 Sep 2026), and the strongest teams showcased at the National AI Meet in Galway (24 Sep 2026). 300+ participants. 2027 dates not announced; prizes not published.",
+      "status": "active",
+      "posted": "2026-12-25"
     }
   ]
 }
