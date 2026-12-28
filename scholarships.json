@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T06:48:42Z",
-  "count": 56,
+  "updated": "2026-12-28T06:50:29Z",
+  "count": 57,
   "scholarships": [
     {
       "id": "S001",
@@ -1121,6 +1121,26 @@
       "notes": "12 awards (up to six per category). Opened 4 Nov 2026; closes 12 noon, Mon 25 Jan 2027 — no late applications. Completed category form goes to pgrenewal@tcd.ie (Category 2 submitted by the supervisor). Students need to find a Trinity supervisor first.",
       "status": "active",
       "posted": "2026-12-25"
+    },
+    {
+      "id": "S057",
+      "country": "ES",
+      "name": "Becas del Gobierno Vasco para estudios universitarios y otros estudios superiores (curso 2026-2027)",
+      "provider": "Gobierno Vasco – Departamento de Ciencia, Universidades e Innovación",
+      "level": "Both",
+      "category": "Need-based",
+      "amount": "Según componentes y renta familiar (ver PDF 'Componentes y cuantías 26-27'); matrícula cubierta hasta el precio público equivalente de la UPV/EHU",
+      "who": "Estudiantes de grado o máster oficial empadronados en la CAPV (a 31-12-2025), con mínimo 60 créditos matriculados, rendimiento académico mínimo y renta por debajo de los umbrales",
+      "deadline": "2026-12-31",
+      "opens": null,
+      "nextRound": "Jul 2027",
+      "abroadOK": "check",
+      "applyUrl": "https://www.euskadi.eus/alumnado-universitario-becas-estudios-universitarios-y-otros-superiores/web01-a3lagun/es/",
+      "source": "Euskadi.eus",
+      "sourceUrl": "https://www.euskadi.eus/alumnado-universitario-becas-estudios-universitarios-y-otros-superiores/web01-a3lagun/es/",
+      "notes": "Convocatoria 2026-27 publicada en el BOPV el 15-07-2026. Plazo general: 16 jul – 16 sep 2026; si la matrícula es posterior, 5 días hábiles tras matricularse, y nunca después del 31 dic 2026. Se solicita con certificado electrónico. La web no aclara si cubre estudios en universidades extranjeras: consulta con la Dirección de Atención y Cuidado de la Comunidad Universitaria. Próxima convocatoria prevista hacia julio de 2027.",
+      "status": "active",
+      "posted": "2026-12-28"
     }
   ]
 }
