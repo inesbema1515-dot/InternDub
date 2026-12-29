@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T06:50:29Z",
-  "count": 44,
+  "updated": "2026-12-29T06:50:31Z",
+  "count": 45,
   "hackathons": [
     {
       "id": "H001",
@@ -95,7 +95,7 @@
       "url": "https://www.hackireland.com/",
       "source": "Hack Ireland",
       "sourceUrl": "https://www.tcd.ie/scss/news/2026/hackeurope-2026/",
-      "notes": "Ireland's premier student hackathon, 30 hours, teams of 4. 2027 dates and cities not announced yet (HackEurope site, Nov 2026). 2026 edition ran in February across Dublin, Paris and Stockholm with a €250k prize pot. Checked 22 Nov 2026: hackireland.com says applications not open yet; venue Dogpatch Labs, 150 spots, teams of 4, 16+. Checked 21 Dec 2026: both sites still show no 2027 dates and applications are not open.",
+      "notes": "Ireland's premier student hackathon, 30 hours, teams of 4. 2027 dates and cities not announced yet (HackEurope site, Nov 2026). 2026 edition ran in February across Dublin, Paris and Stockholm with a €250k prize pot. Checked 22 Nov 2026: hackireland.com says applications not open yet; venue Dogpatch Labs, 150 spots, teams of 4, 16+. Checked 21 Dec 2026: both sites still show no 2027 dates and applications are not open. Checked 29 Dec 2026: hackireland.com still says applications are not open and shows no 2027 date.",
       "status": "active",
       "posted": "2026-11-16"
     },
@@ -1078,6 +1078,33 @@
       "notes": "54-hour Startup Weekend format: Fri 5 Mar 17:00 to Sun 7 Mar 21:00, 2027. Ticket price, venue and prizes not shown yet; refunds up to 7 days before. Register on Eventbrite.",
       "status": "active",
       "posted": "2026-12-27"
+    },
+    {
+      "id": "H046",
+      "name": "Hack and Chill [No AI] – weekly hack night",
+      "organiser": "Tog Hackerspace (Dublin)",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "expected": null,
+      "city": "Dublin",
+      "venue": "Tog Hackerspace, Kylemore Road, Dublin",
+      "format": "In-person",
+      "audience": "Developers, hardware/cybersecurity hobbyists and anyone curious (free)",
+      "tags": [
+        "Hack night",
+        "Cybersecurity",
+        "Hardware",
+        "No AI",
+        "weekly"
+      ],
+      "prize": null,
+      "regDeadline": null,
+      "url": "https://www.meetup.com/tog-dublin-hackerspace/events/317888932/",
+      "source": "hackathonmaxxing.com / Meetup",
+      "sourceUrl": "https://www.hackathonmaxxing.com/event/dublin-jan8-hack-chill-2",
+      "notes": "Relaxed 2-hour hack night (19:00–21:00): bring your own project, no talks, no AI tools. Usually every Friday except the first Friday of the month. Tea, food and tools provided. RSVP on Meetup. Not a competition.",
+      "status": "active",
+      "posted": "2026-12-29"
     }
   ]
 }

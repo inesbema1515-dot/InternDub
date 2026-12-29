@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T06:50:29Z",
-  "count": 215,
+  "updated": "2026-12-29T06:50:31Z",
+  "count": 216,
   "listings": [
     {
       "id": "L001",
@@ -3331,7 +3331,7 @@
       "area": "Dublin + regional offices",
       "duration": "9 weeks (June–August) · fully paid",
       "eligibility": "unknown",
-      "deadline": null,
+      "deadline": "2027-01-29",
       "opens": null,
       "posted": "2026-12-05",
       "source": "The Inroad / Deloitte Ireland",
@@ -3339,7 +3339,7 @@
       "applyUrl": "https://deloitteie.wd3.myworkdayjobs.com/en-US/Early_Careers",
       "contact": "Careers / early-careers team via the apply page",
       "pay": null,
-      "notes": "Deloitte says applications for 2027 are open (individual Dublin postings went up 3 Dec 2026: Advisory – Forensic Technology, Tax & Legal, Tax & Legal – Reward & Development (Gi3), Enabling Areas). Streams: Audit & Assurance; Tax & Legal; Technology & Transformation; Strategy, Risk & Transactions Advisory. Open to undergraduates (year not specified); apply to one stream only. Offices: Dublin, Cork, Limerick, Galway, Belfast. Closing date not published.",
+      "notes": "Deloitte says applications for 2027 are open (individual Dublin postings went up 3 Dec 2026: Advisory – Forensic Technology, Tax & Legal, Tax & Legal – Reward & Development (Gi3), Enabling Areas). Streams: Audit & Assurance; Tax & Legal; Technology & Transformation; Strategy, Risk & Transactions Advisory. Open to undergraduates (year not specified); apply to one stream only. Offices: Dublin, Cork, Limerick, Galway, Belfast. Closing date not published. Update 29 Dec 2026: the Technology & Transformation and Enabling Areas postings on gradireland both close at 12 noon on Friday 29 January 2027 (programme 8 June–27 August 2027; on track for a 2.1; right to work in the Republic of Ireland). Assume the same deadline for the other streams but confirm on each posting.",
       "status": "active"
     },
     {
@@ -4300,6 +4300,26 @@
       "contact": "Careers / early-careers team via the apply page",
       "pay": "€40,000 base (annualised) plus possible variable pay",
       "notes": "Requisition R_1513790, posted 30 Sep 2026. For penultimate-year Bachelor's or Master's students in CS, software/data engineering, AI or related; must be available Jan–Jul 2027 and have an unrestricted right to work in Ireland (no sponsorship). CV and cover letter required. No deadline listed; with a January start it may already be filled, so check the Workday page.",
+      "status": "active"
+    },
+    {
+      "id": "L218",
+      "title": "2027 Technology & Transformation Summer Internship Programme (ROI)",
+      "company": "Deloitte Ireland",
+      "field": "Consulting & Audit",
+      "type": "Summer",
+      "area": "Dublin (hybrid); Cork for AI & Data team only",
+      "duration": "8 June – 27 August 2027",
+      "eligibility": "unknown",
+      "deadline": "2027-01-29",
+      "opens": null,
+      "posted": "2026-12-29",
+      "source": "gradireland / The Inroad",
+      "sourceUrl": "https://gradireland.com/jobs/2027-technology-transformation-summer-internship-programme-roi-263463",
+      "applyUrl": "https://gradireland.com/jobs/2027-technology-transformation-summer-internship-programme-roi-263463",
+      "contact": "Careers / early-careers team via the apply page",
+      "pay": "Competitive (amount not published)",
+      "notes": "Technology track is for technology, engineering, data, business or related Level 8 degree students; Transformation track for business, finance, strategy or technology. On track for a 2.1; legal right to work in the Republic of Ireland. Only one Deloitte summer programme application allowed (part of the umbrella programme L169). Closes 12 noon, 29 Jan 2027.",
       "status": "active"
     }
   ]
